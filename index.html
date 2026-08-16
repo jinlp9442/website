@@ -1,0 +1,4905 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>金履平 | AI产品经理</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <!-- SEO -->
+  <meta name="description" content="金履平 · AI产品经理个人简历 | 滴滴、金山办公、联想AI产品经历">
+  <meta property="og:title" content="金履平 | AI产品经理">
+  <meta property="og:description" content="中央民族大学硕士，拥有滴滴、金山办公、联想AI产品经历。">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <style>
+    /* Dark Theme (default) */
+    :root {
+      --bg-primary: #0A0E17;
+      --bg-secondary: #121829;
+      --bg-accent: #1C2333;
+      --text-primary: #E8ECF4;
+      --text-secondary: #8B95A8;
+      --text-muted: #6B7588;
+      --accent-primary: #6366F1;
+      --accent-primary-light: rgba(99,102,241,0.12);
+      --accent-success: #34D399;
+      --accent-warning: #FBBF24;
+      --accent-warning-deep: #D97706;
+      --accent-danger: #F87171;
+      --border-light: #1E293B;
+      --border-focus: #818CF8;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,0.5);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --vibe-gradient: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #A855F7 100%);
+      --glow-primary: rgba(99,102,241,0.35);
+      --glow-soft: rgba(99,102,241,0.12);
+    }
+
+    /* Light Theme */
+    [data-theme="light"] {
+      --bg-primary: #F8FAFC;
+      --bg-secondary: #FFFFFF;
+      --bg-accent: #F1F5F9;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #94A3B8;
+      --accent-primary: #6366F1;
+      --accent-primary-light: rgba(99,102,241,0.08);
+      --accent-success: #10B981;
+      --accent-warning: #F59E0B;
+      --accent-warning-deep: #B45309;
+      --accent-danger: #EF4444;
+      --border-light: #E2E8F0;
+      --border-focus: #818CF8;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,0.1);
+      --glow-primary: rgba(99,102,241,0.25);
+      --glow-soft: rgba(99,102,241,0.08);
+    }
+
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+    }
+
+    ::selection {
+      background: var(--accent-primary);
+      color: white;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg-accent);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--text-muted);
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--text-secondary);
+    }
+
+    /* Navigation */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 64px;
+      background: rgba(10,14,23,0.85);
+      backdrop-filter: blur(20px) saturate(1.8);
+      -webkit-backdrop-filter: blur(20px) saturate(1.8);
+      border-bottom: 1px solid var(--border-light);
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    [data-theme="light"] .nav {
+      background: rgba(248,250,252,0.85);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .theme-toggle {
+      margin-right: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .theme-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-light);
+      background: var(--bg-secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .theme-btn:hover {
+      background: var(--bg-accent);
+      border-color: var(--border-focus);
+    }
+
+    .nav-ai-btn {
+      position: relative;
+      padding: 7px 16px;
+      background: var(--vibe-gradient);
+      color: white;
+      border: none;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      z-index: 0;
+      overflow: visible;
+    }
+
+    .nav-ai-btn::before {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: 23px;
+      background: conic-gradient(from 0deg, #6366F1, #8B5CF6, #A855F7, #EC4899, #6366F1);
+      z-index: -1;
+      animation: rotateSpin 3s linear infinite;
+      opacity: 0.5;
+      transition: opacity 0.3s;
+    }
+
+    .nav-ai-btn::after {
+      content: '';
+      position: absolute;
+      inset: 1px;
+      border-radius: 19px;
+      background: var(--vibe-gradient);
+      z-index: -1;
+    }
+
+    .nav-ai-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .nav-ai-btn:hover::before {
+      opacity: 1;
+    }
+
+    @keyframes rotateSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    .theme-btn .icon-sun {
+      display: block;
+    }
+
+    .theme-btn .icon-moon {
+      display: none;
+    }
+
+    [data-theme="light"] .theme-btn .icon-sun {
+      display: none;
+    }
+
+    [data-theme="light"] .theme-btn .icon-moon {
+      display: block;
+    }
+
+    .nav-logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-logo svg {
+      width: 28px;
+      height: 28px;
+      color: var(--accent-primary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-link {
+      padding: 8px 16px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--text-primary);
+      background: var(--bg-accent);
+    }
+
+    .nav-link.active {
+      color: var(--accent-primary);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 16px;
+      right: 16px;
+      height: 2px;
+      background: var(--accent-primary);
+      border-radius: 1px;
+    }
+
+    .nav-mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    /* Hero / Match Section */
+    .hero {
+      min-height: 100vh;
+      padding: 120px 24px 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 20%, rgba(99,102,241,0.10) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 40% at 20% 80%, rgba(139,92,246,0.06) 0%, transparent 60%),
+        linear-gradient(180deg, #121829 0%, var(--bg-primary) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    [data-theme="light"] .hero {
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 20%, rgba(99,102,241,0.06) 0%, transparent 70%),
+        linear-gradient(180deg, #FFFFFF 0%, var(--bg-primary) 100%);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(99,102,241,0.06) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(139,92,246,0.04) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    #heroCanvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background: var(--accent-primary-light);
+      color: var(--accent-primary);
+      font-size: 13px;
+      font-weight: 500;
+      border-radius: 20px;
+      margin-bottom: 24px;
+    }
+
+    .hero-title {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, var(--text-primary) 0%, var(--text-secondary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      color: var(--text-secondary);
+      margin-bottom: 48px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Vibe Coding Declaration */
+    .vibe-declaration {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px 32px;
+      margin-bottom: 32px;
+      text-align: left;
+      max-width: 640px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .vibe-declaration::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--vibe-gradient);
+    }
+
+    .vibe-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      background: rgba(99, 102, 241, 0.1);
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    .vibe-badge .vibe-icon {
+      font-size: 14px;
+    }
+
+    .vibe-badge span:last-child {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6366F1;
+    }
+
+    .vibe-text {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .vibe-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .vibe-stats {
+      display: flex;
+      gap: 32px;
+    }
+
+    .vibe-stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .vibe-stat .stat-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .vibe-stat .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Candidate Tags */
+    .candidate-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 24px;
+      margin-bottom: 48px;
+    }
+
+    .c-tag {
+      padding: 8px 20px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 24px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+    }
+
+    .c-tag:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px var(--glow-soft);
+    }
+
+    /* Education Grid */
+    .company-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -0.5px;
+      transition: transform 0.3s ease;
+    }
+
+    .card-item:hover .company-logo {
+      transform: scale(1.05);
+    }
+
+    .logo-didi { background: linear-gradient(135deg, #FF7A00 0%, #FF4D00 100%); }
+    .logo-kingsoft { background: linear-gradient(135deg, #D63031 0%, #E17055 100%); }
+    .logo-lenovo { background: linear-gradient(135deg, #E2231A 0%, #FF6B6B 100%); }
+
+    /* Experience Grid */
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .exp-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: all 0.2s ease;
+    }
+
+    .exp-card:hover {
+      border-color: rgba(99,102,241,0.3);
+      box-shadow: 0 0 0 1px rgba(99,102,241,0.15), 0 8px 24px rgba(99,102,241,0.1);
+      transform: translateY(-4px);
+    }
+
+    .exp-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+
+    .exp-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .exp-period {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .exp-company {
+      font-size: 14px;
+      color: var(--accent-primary);
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .exp-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .exp-tag {
+      padding: 4px 10px;
+      background: var(--accent-primary-light);
+      color: var(--accent-primary);
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 4px;
+    }
+
+    .exp-section {
+      margin-bottom: 16px;
+    }
+
+    .exp-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-section-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .exp-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .exp-list li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 8px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .exp-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 5px;
+      height: 5px;
+      background: var(--accent-primary);
+      border-radius: 50%;
+    }
+
+    .exp-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Card Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .card-item {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      min-height: 200px;
+    }
+
+    .card-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--vibe-gradient);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .card-item:hover::before {
+      opacity: 1;
+    }
+
+    .card-item:hover {
+      border-color: rgba(99,102,241,0.3);
+      box-shadow: 0 0 0 1px rgba(99,102,241,0.15), 0 8px 24px rgba(99,102,241,0.1);
+      transform: translateY(-4px);
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(99,102,241,0.08) 0%, rgba(139,92,246,0.12) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      transition: transform 0.3s ease;
+    }
+
+    .card-item:hover .card-icon {
+      transform: scale(1.05);
+    }
+
+    .card-icon svg {
+      width: 24px;
+      height: 24px;
+      color: var(--accent-primary);
+    }
+
+    .card-cover {
+      width: 100%;
+      height: 100px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      margin-bottom: 16px;
+    }
+
+    .meetwe-cover { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+    .clozy-cover { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+    .vibe-cover { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+    .archivist-cover { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+    .brand-cover { background: linear-gradient(135deg, #0EA5E9 0%, #6366F1 100%); }
+    .validator-cover { background: linear-gradient(135deg, #10B981 0%, #059669 100%); }
+    .mianmian-cover { background: linear-gradient(135deg, #7C3AED 0%, #EC4899 100%); }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .card-meta {
+      font-size: 14px;
+      color: var(--accent-primary);
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .card-tag {
+      padding: 4px 10px;
+      background: var(--bg-accent);
+      border-radius: 4px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .card-hint {
+      font-size: 13px;
+      color: var(--accent-primary);
+      font-weight: 500;
+      margin-top: auto;
+      padding-top: 12px;
+      opacity: 0.6;
+      transition: opacity 0.2s ease;
+    }
+
+    .card-item:hover .card-hint {
+      opacity: 1;
+    }
+
+    /* Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(8px) saturate(1.2);
+      -webkit-backdrop-filter: blur(8px) saturate(1.2);
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .modal-overlay.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.95);
+      background: rgba(18,24,41,0.78);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-lg);
+      width: 92%;
+      max-width: 720px;
+      max-height: min(85vh, 780px);
+      display: flex;
+      flex-direction: column;
+      z-index: 2001;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.25s ease;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.04) inset;
+      overflow: hidden;
+      backdrop-filter: blur(24px) saturate(1.4);
+      -webkit-backdrop-filter: blur(24px) saturate(1.4);
+    }
+
+    [data-theme="light"] .modal {
+      background: rgba(255,255,255,0.72);
+      border-color: rgba(0,0,0,0.08);
+      box-shadow: 0 24px 80px rgba(0,0,0,0.14), 0 0 0 1px rgba(0,0,0,0.03) inset;
+    }
+
+    .modal.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 24px 32px 20px;
+      flex-shrink: 0;
+    }
+
+    .modal-title-group { flex: 1; }
+
+    .modal-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .modal-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .modal-tag {
+      padding: 3px 10px;
+      background: var(--accent-primary-light);
+      color: var(--accent-primary);
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 4px;
+    }
+
+    .modal-tag.dark {
+      background: rgba(99, 102, 241, 0.12);
+      color: #6366F1;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--border-light);
+      background: transparent;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+      margin-left: 12px;
+    }
+
+    .modal-close:hover {
+      background: var(--bg-accent);
+      border-color: var(--text-muted);
+      color: var(--text-primary);
+      transform: rotate(90deg);
+    }
+
+    .modal-body {
+      padding: 0 32px 28px;
+      overflow-y: auto;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .modal-section {
+      padding: 22px 0;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .modal-section:first-child { padding-top: 0; border-top: none; }
+
+    .modal-section-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .modal-list { list-style: none; padding: 0; margin: 0; }
+
+    .modal-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .modal-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      background: var(--accent-primary);
+      border-radius: 50%;
+    }
+
+    .modal-description {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+    }
+
+    .modal-tech-list { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .modal-tech-item {
+      padding: 5px 12px;
+      background: var(--bg-accent);
+      border-radius: 16px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* ============================================
+       Redesigned Modals
+       ============================================ */
+    /* Accent bar at top of modal */
+    .modal-accent-bar {
+      height: 4px;
+      flex-shrink: 0;
+    }
+    .modal-accent-bar--exp {
+      background: linear-gradient(90deg, #F59E0B, #EF4444);
+    }
+    .modal-accent-bar--proj {
+      background: linear-gradient(90deg, #8B5CF6, #EC4899);
+    }
+
+    /* Header with logo/icon — horizontal row: [icon] [title + meta] [close] */
+    .modal-hero {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 24px 28px 20px;
+      flex-shrink: 0;
+    }
+    .modal-hero-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -0.5px;
+      flex-shrink: 0;
+    }
+    .modal-hero-icon--proj {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+    }
+    .modal-hero-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .modal-hero-title {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 5px;
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .modal-hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .modal-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 4px;
+    }
+    .modal-hero-badge--exp {
+      background: rgba(245,158,11,0.1);
+      color: #F59E0B;
+    }
+    .modal-hero-badge--proj {
+      background: rgba(139,92,246,0.1);
+      color: #8B5CF6;
+    }
+    .modal-hero-badge--time {
+      background: var(--bg-accent);
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+    }
+
+    /* Modal body sections */
+    .modal-content {
+      padding: 0 32px 32px;
+      overflow-y: auto;
+      flex: 1;
+      min-height: 0;
+    }
+    .modal-block {
+      margin-bottom: 28px;
+    }
+    .modal-block:last-child { margin-bottom: 0; }
+
+    .modal-block-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .modal-block-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .modal-block-icon--exp {
+      background: rgba(245,158,11,0.1);
+      color: #F59E0B;
+    }
+    .modal-block-icon--proj {
+      background: rgba(139,92,246,0.1);
+      color: #8B5CF6;
+    }
+    .modal-block-icon svg { width: 14px; height: 14px; }
+    .modal-block-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: 0.3px;
+    }
+
+    /* Numbered responsibility list */
+    .modal-num-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .modal-num-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .modal-num-list .num {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      margin-top: 1px;
+    }
+    .modal-num-list .num--exp {
+      background: rgba(245,158,11,0.1);
+      color: #F59E0B;
+    }
+    .modal-num-list .num--proj {
+      background: rgba(139,92,246,0.1);
+      color: #8B5CF6;
+    }
+
+    /* Achievement metric cards */
+    .modal-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+    .modal-metric {
+      background: var(--bg-accent);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.2s ease;
+    }
+    .modal-metric:hover {
+      background: rgba(245,158,11,0.06);
+    }
+    .modal-metric-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(245,158,11,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .modal-metric-icon svg {
+      width: 14px;
+      height: 14px;
+      color: #F59E0B;
+    }
+    .modal-metric-text {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Project description quote */
+    .modal-quote {
+      position: relative;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      background: var(--bg-accent);
+      border-radius: var(--radius-sm);
+      border-left: 3px solid #8B5CF6;
+    }
+
+    /* Tech pills */
+    .modal-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .modal-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 14px;
+      background: var(--bg-accent);
+      border: 1px solid var(--border-light);
+      border-radius: 20px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-family: 'JetBrains Mono', monospace;
+      transition: all 0.2s ease;
+    }
+    .modal-pill:hover {
+      border-color: rgba(139,92,246,0.3);
+      color: #8B5CF6;
+    }
+    .modal-pill::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #8B5CF6;
+      opacity: 0.5;
+    }
+
+    /* Highlights timeline */
+    .modal-timeline-mini {
+      position: relative;
+      padding-left: 24px;
+    }
+    .modal-timeline-mini::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(180deg, #8B5CF6, rgba(139,92,246,0.2));
+    }
+    .modal-timeline-mini li {
+      position: relative;
+      padding: 0 0 16px 0;
+      list-style: none;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .modal-timeline-mini li:last-child { padding-bottom: 0; }
+    .modal-timeline-mini li::before {
+      content: '';
+      position: absolute;
+      left: -20px;
+      top: 7px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #8B5CF6;
+      border: 2px solid var(--bg-secondary);
+      box-shadow: 0 0 0 2px rgba(139,92,246,0.2);
+    }
+
+    /* Match Modal */
+    .match-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(8px) saturate(1.2);
+      -webkit-backdrop-filter: blur(8px) saturate(1.2);
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .match-overlay.show { opacity: 1; visibility: visible; }
+
+    .match-modal {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.95);
+      background: rgba(18,24,41,0.78);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-lg);
+      width: 92%;
+      max-width: 720px;
+      max-height: min(88vh, 840px);
+      display: flex;
+      flex-direction: column;
+      z-index: 2001;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.25s ease;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.04) inset;
+      overflow: hidden;
+      backdrop-filter: blur(24px) saturate(1.4);
+      -webkit-backdrop-filter: blur(24px) saturate(1.4);
+    }
+
+    [data-theme="light"] .match-modal {
+      background: rgba(255,255,255,0.72);
+      border-color: rgba(0,0,0,0.08);
+      box-shadow: 0 24px 80px rgba(0,0,0,0.14), 0 0 0 1px rgba(0,0,0,0.03) inset;
+    }
+
+    .match-modal.show { opacity: 1; visibility: visible; transform: translate(-50%, -50%) scale(1); }
+
+    .match-modal-accent {
+      height: 4px;
+      flex-shrink: 0;
+      background: linear-gradient(90deg, #6366F1, #8B5CF6, #A855F7);
+    }
+
+    .match-modal-hero {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 24px 28px 20px;
+      flex-shrink: 0;
+    }
+
+    .match-modal-hero-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: white;
+    }
+
+    .match-modal-hero-icon svg { width: 22px; height: 22px; }
+
+    .match-modal-hero-info { flex: 1; }
+
+    .match-modal-hero-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .match-modal-hero-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .match-modal-body {
+      padding: 0 28px 28px;
+      overflow-y: auto;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .match-container {
+      background: transparent;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0;
+      text-align: left;
+    }
+
+    .match-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 14px;
+      border: 2px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 14px;
+      line-height: 1.7;
+      resize: vertical;
+      transition: border-color 0.2s ease;
+      background: var(--bg-accent);
+      color: var(--text-primary);
+    }
+
+    .match-textarea:focus {
+      outline: none;
+      border-color: var(--border-focus);
+      background: var(--bg-secondary);
+    }
+
+    .match-textarea::placeholder { color: var(--text-muted); }
+
+    .match-textarea.scanning {
+      border-color: var(--accent-primary);
+      position: relative;
+    }
+
+    @keyframes scanLine {
+      0% { top: 0; opacity: 1; }
+      100% { top: 100%; opacity: 0.3; }
+    }
+
+    .match-textarea-wrap {
+      position: relative;
+      display: block;
+    }
+
+    .match-textarea-wrap .scan-line {
+      display: none;
+      position: absolute;
+      left: 2px;
+      right: 2px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent-primary), transparent);
+      box-shadow: 0 0 12px var(--glow-primary);
+      pointer-events: none;
+      z-index: 1;
+      animation: scanLine 1.2s ease-in-out infinite;
+      border-radius: 1px;
+    }
+
+    .match-textarea-wrap.scanning .scan-line {
+      display: block;
+    }
+
+    .match-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+
+    .match-title {
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-primary);
+    }
+
+    .match-title svg { width: 16px; height: 16px; color: var(--accent-primary); }
+
+    .match-header-actions { display: flex; gap: 8px; }
+
+    .paste-btn, .export-btn {
+      padding: 5px 10px;
+      background: var(--bg-accent);
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .paste-btn:hover, .export-btn:hover { background: var(--border-light); color: var(--text-primary); }
+
+    .paste-btn svg, .export-btn svg { width: 12px; height: 12px; }
+
+    .export-btn { background: var(--accent-primary); color: white; border-color: transparent; }
+
+    .export-btn:hover { background: #4F46E5; }
+
+    .match-actions { display: flex; justify-content: flex-end; margin-top: 12px; }
+
+    .match-btn {
+      padding: 10px 28px;
+      background: var(--accent-primary);
+      color: white;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .match-btn:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 4px 12px var(--glow-primary); }
+
+    .match-btn:disabled { opacity: 0.7; cursor: not-allowed; }
+
+    .match-btn svg { width: 16px; height: 16px; }
+
+    .match-btn.loading .btn-text { display: none; }
+    .match-btn .btn-loading { display: none; }
+    .match-btn.loading .btn-loading { display: flex; align-items: center; gap: 6px; }
+
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .loading-dots span { animation: pulse 1.4s ease-in-out infinite; }
+    .loading-dots span:nth-child(2) { animation-delay: 0.2s; }
+    .loading-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+    .match-results {
+      margin-top: 24px;
+      display: none;
+      animation: fadeInUp 0.4s ease-out;
+    }
+
+    .match-results.show { display: block; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .score-display {
+      text-align: center;
+      padding: 20px;
+      background: var(--bg-accent);
+      border-radius: var(--radius-sm);
+      margin-bottom: 20px;
+    }
+
+    .score-label { font-size: 13px; color: var(--text-secondary); margin-bottom: 6px; }
+    .score-value { font-size: 48px; font-weight: 700; color: var(--accent-success); line-height: 1; }
+    .score-value.medium { color: var(--accent-warning); }
+    .score-value.deep { color: var(--accent-warning-deep); }
+    .score-value.low { color: var(--accent-danger); }
+
+    .score-bar { width: 100%; height: 8px; background: var(--border-light); border-radius: 4px; margin-top: 12px; overflow: hidden; }
+    .score-bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent-success), var(--accent-primary)); border-radius: 4px; width: 0; transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s ease; }
+
+    .dimensions-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+
+    .dimension-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      text-align: center;
+    }
+
+    .dimension-icon {
+      width: 32px; height: 32px; margin: 0 auto 6px;
+      background: var(--accent-primary-light); border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .dimension-icon svg { width: 16px; height: 16px; color: var(--accent-primary); }
+    .dimension-name { font-size: 12px; color: var(--text-secondary); margin-bottom: 2px; }
+    .dimension-score { font-size: 20px; font-weight: 700; color: var(--text-primary); }
+
+    .result-sections { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    .result-section {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+
+    .result-section-title {
+      font-size: 13px; font-weight: 600; color: var(--text-secondary);
+      margin-bottom: 10px; display: flex; align-items: center; gap: 6px;
+    }
+
+    .result-section-title svg { width: 14px; height: 14px; }
+
+    .highlight-item { display: flex; align-items: flex-start; gap: 6px; padding: 6px 0; font-size: 13px; color: var(--text-secondary); }
+    .highlight-item svg { width: 14px; height: 14px; color: var(--accent-success); flex-shrink: 0; margin-top: 2px; }
+    .summary-text { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+
+    .match-btn-row { display: flex; align-items: center; gap: 6px; }
+
+    /* Project Card AI Badge */
+    .project-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 4px;
+    }
+
+    .ai-participation {
+      display: flex;
+      align-items: center;
+    }
+
+    .ai-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      background: rgba(99, 102, 241, 0.1);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      border-radius: 12px;
+      font-size: 11px;
+      color: #6366F1;
+      font-weight: 500;
+    }
+
+    .ai-badge svg {
+      width: 10px;
+      height: 10px;
+    }
+
+    /* AI Toolchain Timeline */
+    .ai-toolchain {
+      margin-top: 80px;
+      width: 100%;
+      max-width: 800px;
+    }
+
+    .ai-toolchain .section-header {
+      margin-bottom: 48px;
+    }
+
+    .ai-toolchain .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      background: rgba(99, 102, 241, 0.1);
+      color: #6366F1;
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    .toolchain-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      padding: 24px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+    }
+
+    .toolchain-step {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .step-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--bg-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+
+    .step-content {
+      flex: 1;
+    }
+
+    .step-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .step-tools {
+      font-size: 12px;
+      color: var(--accent-primary);
+      font-family: 'JetBrains Mono', monospace;
+      margin-bottom: 4px;
+    }
+
+    .step-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .step-time {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+      padding: 4px 12px;
+      background: var(--bg-accent);
+      border-radius: 12px;
+    }
+
+    .toolchain-connector {
+      width: 2px;
+      height: 24px;
+      background: var(--border-light);
+      margin-left: 23px;
+    }
+
+    .toolchain-summary {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      margin-top: 32px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .summary-stat {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .summary-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--accent-success);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .summary-label {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* Keyboard Shortcuts Panel */
+    .shortcuts-panel {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.9);
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      min-width: 320px;
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .shortcuts-panel.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .shortcuts-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1999;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.2s ease;
+    }
+
+    .shortcuts-overlay.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .shortcuts-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .shortcuts-header span {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .shortcuts-close {
+      width: 28px;
+      height: 28px;
+      border: none;
+      background: var(--bg-accent);
+      border-radius: 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+    }
+
+    .shortcuts-close:hover {
+      background: var(--border-light);
+      color: var(--text-primary);
+    }
+
+    .shortcuts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .shortcut-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .shortcut-item kbd {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 32px;
+      height: 28px;
+      padding: 0 8px;
+      background: var(--bg-accent);
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      font-size: 13px;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--text-primary);
+    }
+
+    .shortcut-item span {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* Section Common */
+    .section {
+      padding: 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      background: var(--accent-primary-light);
+      color: var(--accent-primary);
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 4px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Section accent colors */
+    .section--education .section-tag { background: rgba(14,165,233,0.1); color: #0EA5E9; }
+    .section--education .card-item:hover { border-color: rgba(14,165,233,0.4); box-shadow: 0 0 0 1px rgba(14,165,233,0.15), 0 8px 24px rgba(14,165,233,0.1); }
+    .section--education .card-item::before { background: linear-gradient(135deg, #0EA5E9 0%, #06B6D4 100%); }
+
+    .section--experience .section-tag { background: rgba(245,158,11,0.1); color: #F59E0B; }
+    .section--experience .card-item:hover { border-color: rgba(245,158,11,0.4); box-shadow: 0 0 0 1px rgba(245,158,11,0.15), 0 8px 24px rgba(245,158,11,0.1); }
+    .section--experience .card-item::before { background: linear-gradient(135deg, #F59E0B 0%, #EF4444 100%); }
+
+    .section--projects .section-tag { background: rgba(139,92,246,0.1); color: #8B5CF6; }
+    .section--projects .card-item:hover { border-color: rgba(139,92,246,0.4); box-shadow: 0 0 0 1px rgba(139,92,246,0.15), 0 8px 24px rgba(139,92,246,0.1); }
+    .section--projects .card-item::before { background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%); }
+
+    .section--skills .section-tag { background: rgba(16,185,129,0.1); color: #10B981; }
+
+    /* Section dividers */
+    .section + .section {
+      position: relative;
+    }
+    .section + .section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 10%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    /* Section scroll transition */
+    .section {
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .section.section--exiting {
+      opacity: 0.1;
+      transform: translateY(-16px);
+      pointer-events: none;
+    }
+    .section.section--entering {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .about-avatar {
+      width: 280px;
+      height: 280px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, var(--accent-primary) 0%, #8B5CF6 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 0 3px var(--bg-primary), 0 0 0 5px rgba(99,102,241,0.3);
+      animation: avatarGlow 2s ease-in-out 1;
+    }
+
+    @keyframes avatarGlow {
+      0%, 100% { box-shadow: 0 0 0 3px var(--bg-primary), 0 0 0 5px rgba(99,102,241,0.3), 0 0 30px rgba(99,102,241,0.1); }
+      50% { box-shadow: 0 0 0 3px var(--bg-primary), 0 0 0 5px rgba(139,92,246,0.5), 0 0 50px rgba(99,102,241,0.2); }
+    }
+
+    .about-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-avatar-placeholder {
+      font-size: 96px;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .about-content h3 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .about-title {
+      font-size: 16px;
+      color: var(--accent-primary);
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .about-summary {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: var(--bg-accent);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .contact-item svg {
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+    }
+
+    /* Education Timeline */
+    .education-timeline {
+      position: relative;
+      padding-left: 32px;
+    }
+
+    .education-timeline::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--border-light);
+    }
+
+    .education-item {
+      position: relative;
+      padding-bottom: 40px;
+    }
+
+    .education-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .education-item::before {
+      content: '';
+      position: absolute;
+      left: -32px;
+      top: 4px;
+      width: 16px;
+      height: 16px;
+      background: var(--bg-secondary);
+      border: 3px solid var(--accent-primary);
+      border-radius: 50%;
+    }
+
+    .education-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: all 0.2s ease;
+    }
+
+    .education-card:hover {
+      border-color: rgba(99,102,241,0.3);
+      box-shadow: 0 0 0 1px rgba(99,102,241,0.15), 0 8px 24px rgba(99,102,241,0.1);
+      transform: translateX(8px);
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .education-school {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .education-period {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .education-degree {
+      font-size: 14px;
+      color: var(--accent-primary);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .education-major {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .education-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .education-highlight {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      background: var(--bg-accent);
+      border-radius: 4px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .education-highlight svg {
+      width: 12px;
+      height: 12px;
+      color: var(--accent-success);
+    }
+
+    /* Experience Cards */
+    .experience-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .experience-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .experience-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--vibe-gradient);
+      z-index: 1;
+    }
+
+    .experience-card:hover {
+      border-color: rgba(99,102,241,0.3);
+      box-shadow: 0 0 0 1px rgba(99,102,241,0.15), 0 4px 16px rgba(99,102,241,0.08);
+    }
+
+    .experience-card.expanded {
+      box-shadow: var(--shadow-md);
+    }
+
+    .experience-header {
+      padding: 24px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .experience-info {
+      flex: 1;
+    }
+
+    .experience-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .experience-title svg {
+      width: 20px;
+      height: 20px;
+      color: var(--accent-primary);
+    }
+
+    .experience-meta {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .experience-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .experience-tag {
+      padding: 4px 10px;
+      background: var(--accent-primary-light);
+      color: var(--accent-primary);
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 4px;
+    }
+
+    .experience-toggle {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-accent);
+      border-radius: 50%;
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+      margin-left: 16px;
+    }
+
+    .experience-toggle svg {
+      width: 18px;
+      height: 18px;
+      color: var(--text-secondary);
+    }
+
+    .experience-card.expanded .experience-toggle {
+      transform: rotate(180deg);
+    }
+
+    .experience-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+
+    .experience-card.expanded .experience-content {
+      max-height: 500px;
+    }
+
+    .experience-content-inner {
+      padding: 0 24px 24px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .experience-section {
+      padding-top: 20px;
+    }
+
+    .experience-section-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .experience-section-title svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .experience-list-items {
+      list-style: none;
+    }
+
+    .experience-list-items li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .experience-list-items li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 6px;
+      height: 6px;
+      background: var(--accent-primary);
+      border-radius: 50%;
+    }
+
+    /* Skills Section */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    .radar-container {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .radar-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    #radarChart {
+      width: 100%;
+      flex: 1;
+      min-height: 240px;
+    }
+
+    .skills-categories {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .skill-category {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .skill-category-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .skill-category-title svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent-primary);
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-tag {
+      padding: 6px 14px;
+      background: var(--bg-accent);
+      border-radius: 20px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+    }
+
+    .skill-tag:hover {
+      background: var(--accent-primary-light);
+      color: var(--accent-primary);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px var(--glow-soft);
+    }
+
+    /* Projects Section */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .project-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .project-card:hover {
+      border-color: rgba(99,102,241,0.3);
+      box-shadow: 0 0 0 1px rgba(99,102,241,0.15), 0 8px 24px rgba(99,102,241,0.1);
+      transform: translateY(-4px);
+    }
+
+    .project-cover {
+      height: 180px;
+      background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-cover::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--vibe-gradient);
+    }
+
+    .cover-icon {
+      width: 52px;
+      height: 52px;
+      color: rgba(255,255,255,0.95);
+      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.15));
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover .cover-icon {
+      transform: scale(1.1);
+    }
+
+    .cover-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.8);
+      letter-spacing: 0.5px;
+    }
+
+    .project-cover.meetwe {
+      background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+    }
+
+    .project-cover.clozy {
+      background: linear-gradient(135deg, #6366F1 0%, #06B6D4 100%);
+    }
+
+    .project-cover.vibe {
+      background: linear-gradient(135deg, #10B981 0%, #6366F1 100%);
+    }
+
+    .project-info {
+      padding: 20px;
+    }
+
+    .project-name {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .project-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .project-tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .project-tech-tag {
+      padding: 4px 10px;
+      background: var(--bg-accent);
+      border-radius: 4px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* ============================================
+       方案A: 教育背景时间轴
+       ============================================ */
+    .timeline {
+      position: relative;
+      padding-left: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 15px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--accent-primary), var(--border-light));
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 48px;
+    }
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+    .timeline-dot {
+      position: absolute;
+      left: -40px;
+      top: 6px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--bg-secondary);
+      border: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+    }
+    .timeline-dot svg {
+      width: 14px;
+      height: 14px;
+      color: var(--accent-primary);
+    }
+    .timeline-item:first-child .timeline-dot {
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 4px var(--glow-soft);
+    }
+    .timeline-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: all 0.3s ease;
+    }
+    .timeline-card:hover {
+      border-color: rgba(14,165,233,0.4);
+      box-shadow: 0 4px 16px rgba(14,165,233,0.1);
+      transform: translateX(4px);
+    }
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+    .timeline-school {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .timeline-period {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+      white-space: nowrap;
+    }
+    .timeline-degree {
+      font-size: 16px;
+      color: #0EA5E9;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .timeline-major {
+      font-size: 15px;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+    .timeline-stats {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .timeline-stat {
+      flex: 1;
+      min-width: 80px;
+      background: var(--bg-accent);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+    .timeline-stat:hover {
+      background: rgba(14,165,233,0.08);
+    }
+    .timeline-stat-value {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .timeline-stat-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* ============================================
+       方案B: 实习经历增强型横卡
+       ============================================ */
+    .exp-enhanced {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .exp-enhanced-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 0;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      position: relative;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+    .exp-enhanced-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(135deg, #F59E0B 0%, #EF4444 100%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .exp-enhanced-card:hover::before {
+      opacity: 1;
+    }
+    .exp-enhanced-card:hover {
+      border-color: rgba(245,158,11,0.4);
+      box-shadow: 0 0 0 1px rgba(245,158,11,0.12), 0 8px 24px rgba(245,158,11,0.08);
+      transform: translateY(-2px);
+    }
+    .exp-enhanced-top {
+      padding: 24px 24px 0;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+    .exp-enhanced-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -0.5px;
+      flex-shrink: 0;
+    }
+    .exp-enhanced-right {
+      flex: 1;
+    }
+    .exp-enhanced-header-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .exp-enhanced-company {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-primary);
+      flex: 1;
+    }
+    .exp-enhanced-time {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .exp-enhanced-subtitle {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .exp-enhanced-divider {
+      border: none;
+      border-top: 1px solid var(--border-light);
+      margin: 12px 24px 0;
+    }
+    .exp-enhanced-body {
+      padding: 16px 24px 20px;
+    }
+    .exp-enhanced-section-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+    .exp-enhanced-results {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .exp-result-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background: rgba(245,158,11,0.08);
+      border: 1px solid rgba(245,158,11,0.15);
+      border-radius: 20px;
+      font-size: 13px;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+    .exp-result-chip svg {
+      width: 12px;
+      height: 12px;
+      color: #F59E0B;
+      flex-shrink: 0;
+    }
+    .exp-enhanced-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 24px 20px;
+      margin-top: auto;
+    }
+    .exp-enhanced-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .exp-enhanced-tag {
+      padding: 4px 10px;
+      background: rgba(245,158,11,0.1);
+      color: #F59E0B;
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 4px;
+    }
+    .exp-enhanced-detail {
+      font-size: 13px;
+      color: #F59E0B;
+      font-weight: 500;
+      opacity: 0.7;
+      transition: opacity 0.2s ease;
+    }
+    .exp-enhanced-card:hover .exp-enhanced-detail {
+      opacity: 1;
+    }
+
+    /* ============================================
+       方案C: 项目封面故事卡
+       ============================================ */
+    .projects-grid-enhanced {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .project-story-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+    .project-story-card:hover {
+      border-color: rgba(139,92,246,0.4);
+      box-shadow: 0 0 0 1px rgba(139,92,246,0.12), 0 8px 24px rgba(139,92,246,0.1);
+      transform: translateY(-4px);
+    }
+    .project-story-cover {
+      height: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      position: relative;
+    }
+    .project-story-cover::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 40px;
+      background: linear-gradient(transparent, var(--bg-secondary));
+    }
+    .project-story-cover .cover-icon {
+      width: 36px;
+      height: 36px;
+      color: rgba(255,255,255,0.95);
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2));
+    }
+    .project-story-cover .cover-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.95);
+      text-shadow: 0 1px 4px rgba(0,0,0,0.2);
+      letter-spacing: 0.5px;
+    }
+    .project-story-body {
+      padding: 16px 20px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .project-story-subtitle {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .project-story-ai {
+      margin-bottom: 16px;
+    }
+    .project-story-ai-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .project-story-ai-bar {
+      height: 6px;
+      background: var(--bg-accent);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .project-story-ai-fill {
+      height: 100%;
+      border-radius: 3px;
+      background: linear-gradient(90deg, #8B5CF6, #EC4899);
+      transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .project-story-card:hover .project-story-ai-fill {
+      box-shadow: 0 0 8px rgba(139,92,246,0.4);
+    }
+    .project-story-tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .project-story-tech span {
+      padding: 3px 8px;
+      background: var(--bg-accent);
+      border-radius: 4px;
+      font-size: 11px;
+      color: var(--text-secondary);
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .project-story-hint {
+      margin-top: auto;
+      font-size: 13px;
+      color: #8B5CF6;
+      font-weight: 500;
+      opacity: 0.6;
+      transition: opacity 0.2s ease;
+    }
+    .project-story-card:hover .project-story-hint {
+      opacity: 1;
+    }
+
+    @media (max-width: 1024px) {
+      .projects-grid-enhanced {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .exp-enhanced {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 768px) {
+      .projects-grid-enhanced {
+        grid-template-columns: 1fr;
+      }
+      .exp-enhanced {
+        grid-template-columns: 1fr;
+      }
+      .timeline {
+        padding-left: 32px;
+      }
+      .timeline-dot {
+        left: -32px;
+        width: 26px;
+        height: 26px;
+      }
+      .timeline-stats {
+        gap: 8px;
+      }
+      .timeline-stat {
+        min-width: 80px;
+        padding: 10px 12px;
+      }
+    }
+
+    /* Footer */
+    .footer {
+      background: linear-gradient(180deg, var(--bg-secondary) 0%, #0F1629 100%);
+      color: var(--text-primary);
+      padding: 48px 24px;
+      margin-top: 80px;
+      position: relative;
+    }
+
+    [data-theme="light"] .footer {
+      background: linear-gradient(180deg, var(--bg-secondary) 0%, #E8ECF4 100%);
+    }
+
+    .footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 10%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent-primary), transparent);
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-cta {
+      text-align: center;
+      padding: 32px 0 40px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-text {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .footer-ai-signature {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-link:hover {
+      color: var(--accent-primary);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .about-avatar {
+        margin: 0 auto;
+        width: 200px;
+        height: 200px;
+      }
+
+      .contact-list {
+        justify-content: center;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .dimensions-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .result-sections {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Mobile Nav Backdrop */
+    .nav-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      top: 64px;
+      background: rgba(0,0,0,0.4);
+      z-index: 999;
+    }
+    .nav-backdrop.show {
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: var(--bg-secondary);
+        flex-direction: column;
+        padding: 16px;
+        border-bottom: 1px solid var(--border-light);
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav-links.show {
+        display: flex;
+        background: var(--bg-secondary);
+        border-bottom: 1px solid var(--border-light);
+      }
+
+      .nav-mobile-toggle {
+        display: block;
+      }
+
+      .hero-title {
+        font-size: 32px;
+      }
+
+      .hero-subtitle {
+        font-size: 16px;
+      }
+
+      .section {
+        padding: 48px 16px;
+      }
+
+      .section-title {
+        font-size: 24px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+      }
+
+      .footer-cta {
+        padding: 24px 0 28px;
+      }
+
+      .modal, .match-modal {
+        width: 96%;
+        max-height: 92vh;
+        border-radius: var(--radius-md);
+      }
+
+      .dimensions-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .result-sections {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-ai-btn {
+        padding: 5px 10px;
+        font-size: 11px;
+      }
+
+      .shortcuts-panel {
+        min-width: auto;
+        width: 90%;
+        max-width: 340px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    /* Animation classes */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Stagger children in card grids */
+    .fade-in.visible .card-item,
+    .fade-in.visible .project-card,
+    .fade-in.visible .skill-category {
+      animation: staggerIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .fade-in.visible .card-item:nth-child(1),
+    .fade-in.visible .project-card:nth-child(1),
+    .fade-in.visible .skill-category:nth-child(1) { animation-delay: 0.05s; }
+    .fade-in.visible .card-item:nth-child(2),
+    .fade-in.visible .project-card:nth-child(2),
+    .fade-in.visible .skill-category:nth-child(2) { animation-delay: 0.12s; }
+    .fade-in.visible .card-item:nth-child(3),
+    .fade-in.visible .project-card:nth-child(3),
+    .fade-in.visible .skill-category:nth-child(3) { animation-delay: 0.19s; }
+
+    @keyframes staggerIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 16px;
+      padding: 12px 24px;
+      background: var(--accent-primary);
+      color: #fff;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 600;
+      z-index: 9999;
+      text-decoration: none;
+      transition: top 0.2s ease;
+    }
+    .skip-link:focus {
+      top: 8px;
+    }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .fade-in {
+        opacity: 1;
+        transform: none;
+      }
+      .fade-in .card-item,
+      .fade-in .project-card,
+      .fade-in .skill-category {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+      .nav-ai-btn::before {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Link for Keyboard Users -->
+  <a href="#about" class="skip-link">跳到主要内容</a>
+
+  <!-- Keyboard Shortcuts Panel -->
+  <div class="shortcuts-panel" id="shortcutsPanel">
+    <div class="shortcuts-header">
+      <span>快捷键</span>
+      <button class="shortcuts-close" onclick="toggleShortcutsPanel()" aria-label="关闭快捷键面板">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="shortcuts-list">
+      <div class="shortcut-item">
+        <kbd>?</kbd>
+        <span>打开快捷键面板</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>D</kbd>
+        <span>切换浅色模式</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>E</kbd>
+        <span>导出简历JSON</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>1</kbd>
+        <span>导航到主页</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>2</kbd>
+        <span>导航到关于我</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>3</kbd>
+        <span>导航到教育背景</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>4</kbd>
+        <span>导航到实习经历</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>5</kbd>
+        <span>导航到项目经历</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>6</kbd>
+        <span>导航到技能特长</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>M</kbd>
+        <span>打开AI匹配</span>
+      </div>
+      <div class="shortcut-item">
+        <kbd>Esc</kbd>
+        <span>关闭弹窗/面板</span>
+      </div>
+    </div>
+  </div>
+  <div class="shortcuts-overlay" id="shortcutsOverlay" onclick="toggleShortcutsPanel()"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <div class="theme-toggle">
+        <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="切换浅色模式 (D)">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="nav-ai-btn" id="navAiBtn" onclick="openMatchModal()" title="AI 岗位匹配">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          AI 匹配
+        </button>
+      </div>
+      <a href="#hero" class="nav-logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+        金履平
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">主页</a>
+        <a href="#about" class="nav-link">关于我</a>
+        <a href="#education" class="nav-link">教育背景</a>
+        <a href="#experience" class="nav-link">实习经历</a>
+        <a href="#projects" class="nav-link">项目经历</a>
+        <a href="#skills" class="nav-link">技能特长</a>
+      </div>
+      <button class="nav-mobile-toggle" id="mobileToggle" aria-label="菜单">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <h1 class="hero-title" style="background:var(--vibe-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">金履平</h1>
+      <p class="hero-subtitle" style="font-size:20px;font-weight:500;color:var(--accent-primary);margin-bottom:12px;">AI产品经理 × 经济学背景</p>
+      <p class="hero-subtitle">以经济学思维驱动产品决策，用AI技术赋能业务增长</p>
+
+    </div>
+  </section>
+
+
+  <!-- Match Modal -->
+  <div class="match-overlay" id="matchOverlay" onclick="closeMatchModal()"></div>
+  <div class="match-modal" id="matchModal" role="dialog" aria-modal="true">
+    <div class="match-modal-accent"></div>
+    <div class="match-modal-hero">
+      <div class="match-modal-hero-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+      </div>
+      <div class="match-modal-hero-info">
+        <div class="match-modal-hero-title">AI 岗位匹配</div>
+        <div class="match-modal-hero-meta">粘贴 JD，即刻分析匹配度</div>
+      </div>
+      <button class="modal-close" onclick="closeMatchModal()" aria-label="关闭AI匹配">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="match-modal-body">
+      <div class="match-container">
+        <div class="match-header">
+          <div class="match-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            职位描述分析
+          </div>
+          <div class="match-header-actions">
+            <button class="paste-btn" id="pasteBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              粘贴示例JD
+            </button>
+            <button class="export-btn" id="exportBtn" onclick="exportResumeJSON()" title="导出简历JSON (E)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              导出JSON
+            </button>
+          </div>
+        </div>
+        <div class="match-textarea-wrap" id="jdWrap">
+          <div class="scan-line"></div>
+          <textarea class="match-textarea" id="jdInput" placeholder="在此粘贴职位描述(JD),系统将分析您与该岗位的匹配程度..."></textarea>
+        </div>
+        <div class="match-actions">
+          <button class="match-btn" id="matchBtn">
+            <span class="btn-text">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+              开始匹配
+            </span>
+            <span class="btn-loading">
+              <svg class="spinner" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="animation:spin 1s linear infinite;">
+                <circle cx="12" cy="12" r="10" stroke-opacity="0.25"></circle>
+                <path d="M12 2a10 10 0 0 1 10 10" stroke-linecap="round"></path>
+              </svg>
+              智能分析中
+            </span>
+          </button>
+        </div>
+
+        <div class="match-results" id="matchResults" role="status" aria-live="polite">
+          <div class="score-display">
+            <div class="score-label">综合匹配度</div>
+            <div class="score-value" id="totalScore">0</div>
+            <div class="score-bar">
+              <div class="score-bar-fill" id="scoreBarFill"></div>
+            </div>
+          </div>
+
+          <div class="dimensions-grid">
+            <div class="dimension-card">
+              <div class="dimension-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="dimension-name">学历</div>
+              <div class="dimension-score" id="eduScore">0</div>
+            </div>
+            <div class="dimension-card">
+              <div class="dimension-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <div class="dimension-name">经验</div>
+              <div class="dimension-score" id="expScore">0</div>
+            </div>
+            <div class="dimension-card">
+              <div class="dimension-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="dimension-name">技能</div>
+              <div class="dimension-score" id="skillScore">0</div>
+            </div>
+            <div class="dimension-card">
+              <div class="dimension-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div class="dimension-name">软技能</div>
+              <div class="dimension-score" id="softScore">0</div>
+            </div>
+          </div>
+
+          <div class="result-sections">
+            <div class="result-section">
+              <div class="result-section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                匹配亮点
+              </div>
+              <div id="highlights"></div>
+            </div>
+            <div class="result-section">
+              <div class="result-section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+                匹配总结
+              </div>
+              <p class="summary-text" id="summary"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="section-header fade-in">
+      <div class="section-tag">About</div>
+      <h2 class="section-title">关于我</h2>
+      <p class="section-desc">经济学思维 × AI技术，聚焦产品价值创造</p>
+    </div>
+    <div class="about-grid fade-in">
+      <div class="about-avatar">
+        <svg viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <defs>
+            <radialGradient id="bgGrad" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#7C8CF8"/>
+              <stop offset="100%" stop-color="#4F46E5"/>
+            </radialGradient>
+            <linearGradient id="personGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#E0E7FF"/>
+              <stop offset="100%" stop-color="#C7D2FE"/>
+            </linearGradient>
+          </defs>
+          <rect width="280" height="280" rx="16" fill="url(#bgGrad)"/>
+          <g transform="translate(140,155)" opacity="0.15">
+            <circle r="100" fill="white"/>
+          </g>
+          <circle cx="140" cy="105" r="36" fill="url(#personGrad)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+          <path d="M92 210 Q92 165 140 160 Q188 165 188 210 L188 220 Q188 228 180 228 L100 228 Q92 228 92 220 Z" fill="url(#personGrad)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+          <circle cx="126" cy="100" r="3.5" fill="#4F46E5"/>
+          <circle cx="154" cy="100" r="3.5" fill="#4F46E5"/>
+          <path d="M130 116 Q140 124 150 116" stroke="#4F46E5" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <rect x="105" y="240" width="70" height="8" rx="4" fill="rgba(255,255,255,0.5)"/>
+          <rect x="115" y="248" width="50" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+          <g opacity="0.6">
+            <circle cx="50" cy="60" r="4" fill="white"/>
+            <circle cx="230" cy="80" r="3" fill="white"/>
+            <circle cx="60" cy="220" r="3" fill="white"/>
+            <circle cx="220" cy="200" r="4" fill="white"/>
+            <path d="M45 140 L55 140" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M225 130 L235 130" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M140 40 L140 50" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+      <div class="about-content">
+        <h3>金履平</h3>
+        <div class="about-title">AI产品经理 &amp; 经济学硕士在读</div>
+        <p class="about-summary">
+          中央民族大学中国少数民族经济硕士，具备经济学理论基础与AI产品实践能力。拥有滴滴、金山办公、联想AI产品经历，覆盖客服标签与Agent、AI审批、项目风险管控及智能投标等场景。善于从用户需求出发设计产品方案，用AI技术解决业务痛点。
+        </p>
+        <div class="contact-list">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            jlp9442@163.com
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            18212589442
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+            </svg>
+            https://github.com/jinlp9442
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section section--education" id="education">
+    <div class="section-header fade-in">
+      <div class="section-tag">Education</div>
+      <h2 class="section-title">教育背景</h2>
+      <p class="section-desc">经济学与少数民族经济的学术积累</p>
+    </div>
+    <div class="timeline fade-in">
+      <div class="timeline-item">
+        <div class="timeline-dot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div class="timeline-school">中央民族大学</div>
+            <div class="timeline-period">2024 — 2027</div>
+          </div>
+          <div class="timeline-degree">硕士 · 中国少数民族经济</div>
+          <div class="timeline-major">经济学理论与民族地区发展研究</div>
+          <div class="timeline-stats">
+            <div class="timeline-stat">
+              <div class="timeline-stat-value">4.20</div>
+              <div class="timeline-stat-label">GPA / 5.0</div>
+            </div>
+            <div class="timeline-stat">
+              <div class="timeline-stat-value">2/26</div>
+              <div class="timeline-stat-label">专业排名</div>
+            </div>
+            <div class="timeline-stat">
+              <div class="timeline-stat-value">2次</div>
+              <div class="timeline-stat-label">学业二等奖学金</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div class="timeline-school">大连民族大学</div>
+            <div class="timeline-period">2020 — 2024</div>
+          </div>
+          <div class="timeline-degree">学士 · 经济学</div>
+          <div class="timeline-major">经济理论与应用研究</div>
+          <div class="timeline-stats">
+            <div class="timeline-stat">
+              <div class="timeline-stat-value">3.90</div>
+              <div class="timeline-stat-label">GPA / 5.0</div>
+            </div>
+            <div class="timeline-stat">
+              <div class="timeline-stat-value">5/144</div>
+              <div class="timeline-stat-label">专业排名</div>
+            </div>
+            <div class="timeline-stat">
+              <div class="timeline-stat-value">3次</div>
+              <div class="timeline-stat-label">综合二等奖学金</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section section--experience" id="experience">
+    <div class="section-header fade-in">
+      <div class="section-tag">Experience</div>
+      <h2 class="section-title">实习经历</h2>
+      <p class="section-desc">在顶尖企业中打磨AI产品能力</p>
+    </div>
+    <div class="exp-enhanced fade-in">
+      <div class="exp-enhanced-card" onclick="openModal('exp1')" role="button" tabindex="0" aria-label="查看滴滴出行实习详情" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('exp1')}">
+        <div class="exp-enhanced-top">
+          <div class="exp-enhanced-logo logo-didi">滴滴</div>
+          <div class="exp-enhanced-right">
+            <div class="exp-enhanced-header-row">
+              <div class="exp-enhanced-company">滴滴出行</div>
+              <div class="exp-enhanced-time">2026.07 — 至今</div>
+            </div>
+            <div class="exp-enhanced-subtitle">AI产品经理 · 平台产品部</div>
+          </div>
+        </div>
+        <hr class="exp-enhanced-divider">
+        <div class="exp-enhanced-body">
+          <div class="exp-enhanced-section-label">参与项目</div>
+          <div class="exp-enhanced-results" style="margin-bottom:16px;">
+            <div class="exp-result-chip">流量标签</div>
+            <div class="exp-result-chip">客服需求评审 Skill</div>
+            <div class="exp-result-chip">标签需求 Agent</div>
+          </div>
+          <div class="exp-enhanced-section-label">核心成果</div>
+          <div class="exp-enhanced-results">
+            <div class="exp-result-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              独立负责 15 个标签需求
+            </div>
+            <div class="exp-result-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Skill 评审准确率约 91%
+            </div>
+            <div class="exp-result-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              需求理解准确率约 91.6%
+            </div>
+          </div>
+        </div>
+        <div class="exp-enhanced-footer">
+          <div class="exp-enhanced-tags">
+            <span class="exp-enhanced-tag">Agent编排</span>
+            <span class="exp-enhanced-tag">Skill设计</span>
+            <span class="exp-enhanced-tag">评测体系</span>
+          </div>
+          <div class="exp-enhanced-detail">详情 →</div>
+        </div>
+      </div>
+      <div class="exp-enhanced-card" onclick="openModal('exp2')" role="button" tabindex="0" aria-label="查看金山办公实习详情" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('exp2')}">
+        <div class="exp-enhanced-top">
+          <div class="exp-enhanced-logo logo-kingsoft">WPS</div>
+          <div class="exp-enhanced-right">
+            <div class="exp-enhanced-header-row">
+              <div class="exp-enhanced-company">北京金山办公软件股份有限公司</div>
+              <div class="exp-enhanced-time">2026.04 — 2026.06</div>
+            </div>
+            <div class="exp-enhanced-subtitle">AI产品经理 · 数字化产品部</div>
+          </div>
+        </div>
+        <hr class="exp-enhanced-divider">
+        <div class="exp-enhanced-body">
+          <div class="exp-enhanced-section-label">参与项目</div>
+          <div class="exp-enhanced-results" style="margin-bottom:16px;">
+            <div class="exp-result-chip">AI+客户审批</div>
+            <div class="exp-result-chip">AI+项目风险管控</div>
+          </div>
+          <div class="exp-enhanced-section-label">核心成果</div>
+          <div class="exp-enhanced-results">
+            <div class="exp-result-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              整组识别准确率 92.3%
+            </div>
+            <div class="exp-result-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              人工审批效率提升约 80%
+            </div>
+            <div class="exp-result-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              风险汇总 3小时 → 1分钟
+            </div>
+          </div>
+        </div>
+        <div class="exp-enhanced-footer">
+          <div class="exp-enhanced-tags">
+            <span class="exp-enhanced-tag">Prompt优化</span>
+            <span class="exp-enhanced-tag">流程设计</span>
+            <span class="exp-enhanced-tag">风险看板</span>
+          </div>
+          <div class="exp-enhanced-detail">详情 →</div>
+        </div>
+      </div>
+      <div class="exp-enhanced-card" onclick="openModal('exp3')" role="button" tabindex="0" aria-label="查看联想实习详情" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('exp3')}">
+        <div class="exp-enhanced-top">
+          <div class="exp-enhanced-logo logo-lenovo">Lenovo</div>
+          <div class="exp-enhanced-right">
+            <div class="exp-enhanced-header-row">
+              <div class="exp-enhanced-company">联想（北京）有限公司</div>
+              <div class="exp-enhanced-time">2025.08 — 2025.12</div>
+            </div>
+            <div class="exp-enhanced-subtitle">解决方案产品经理 · Digital Transformation</div>
+          </div>
+        </div>
+        <hr class="exp-enhanced-divider">
+        <div class="exp-enhanced-body">
+          <div class="exp-enhanced-section-label">参与项目</div>
+          <div class="exp-enhanced-results" style="margin-bottom:16px;">
+            <div class="exp-result-chip">智能投标 AI Bidding</div>
+          </div>
+          <div class="exp-enhanced-section-label">核心成果</div>
+          <div class="exp-enhanced-results">
+            <div class="exp-result-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>调研 10 款行业产品</div>
+            <div class="exp-result-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>完成 10 组真实测试</div>
+            <div class="exp-result-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>处理时间节省约 75%</div>
+          </div>
+        </div>
+        <div class="exp-enhanced-footer">
+          <div class="exp-enhanced-tags">
+            <span class="exp-enhanced-tag">竞品调研</span>
+            <span class="exp-enhanced-tag">方案设计</span>
+            <span class="exp-enhanced-tag">Agent协作</span>
+          </div>
+          <div class="exp-enhanced-detail">详情 →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section section--projects" id="projects">
+    <div class="section-header fade-in">
+      <div class="section-tag">Projects</div>
+      <h2 class="section-title">项目经历</h2>
+      <p class="section-desc">独立设计与开发，探索AI产品化落地</p>
+    </div>
+    <div class="projects-grid-enhanced fade-in">
+      <div class="project-story-card" onclick="openModal('proj4')" role="button" tabindex="0" aria-label="查看面面AI面试训练伴侣详情" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('proj4')}">
+        <div class="project-story-cover mianmian-cover">
+          <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path><path d="M8 9h8M8 13h5"></path></svg>
+          <span class="cover-title">面面</span>
+        </div>
+        <div class="project-story-body">
+          <p class="project-story-subtitle">贯穿材料准备、模拟面试、复盘诊断与专项重练的 AI 面试训练伴侣</p>
+          <div class="project-story-tech">
+            <span>AI Workflow</span>
+            <span>Evidence-driven</span>
+            <span>评测体系</span>
+          </div>
+          <div class="project-story-hint">查看详情 →</div>
+        </div>
+      </div>
+      <div class="project-story-card" onclick="openModal('proj1')" role="button" tabindex="0" aria-label="查看AI文档智能整理工具详情" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('proj1')}">
+        <div class="project-story-cover archivist-cover">
+          <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+          <span class="cover-title">Smart Archivist</span>
+        </div>
+        <div class="project-story-body">
+          <p class="project-story-subtitle">AI驱动的多模态文档自动整理管线，将碎片化资料转化为结构化知识库文档</p>
+          <div class="project-story-tech">
+            <span>Claude Code</span>
+            <span>多模态OCR</span>
+            <span>设计系统</span>
+          </div>
+          <div class="project-story-hint">查看详情 →</div>
+        </div>
+      </div>
+      <div class="project-story-card" onclick="openModal('proj2')" role="button" tabindex="0" aria-label="查看AI个人品牌网站详情" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('proj2')}">
+        <div class="project-story-cover brand-cover">
+          <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          <span class="cover-title">AI Resume Site</span>
+        </div>
+        <div class="project-story-body">
+          <p class="project-story-subtitle">AI驱动的个人简历网页，集成岗位智能匹配引擎与完整设计系统</p>
+          <div class="project-story-tech">
+            <span>HTML/CSS/JS</span>
+            <span>语义分析</span>
+            <span>Design Token</span>
+          </div>
+          <div class="project-story-hint">查看详情 →</div>
+        </div>
+      </div>
+      <div class="project-story-card" onclick="openModal('proj3')" role="button" tabindex="0" aria-label="查看B端AI功能验证体系详情" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('proj3')}">
+        <div class="project-story-cover validator-cover">
+          <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+          <span class="cover-title">B2B AI Validation</span>
+        </div>
+        <div class="project-story-body">
+          <p class="project-story-subtitle">B端AI功能PRD→上线前验证包：PRD解析→测评集→Bad Case回归→灰度门槛</p>
+          <div class="project-story-tech">
+            <span>Claude Code</span>
+            <span>Python</span>
+            <span>Prompt工程</span>
+          </div>
+          <div class="project-story-hint">查看详情 →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section section--skills" id="skills">
+    <div class="section-header fade-in">
+      <div class="section-tag">Skills</div>
+      <h2 class="section-title">技能特长</h2>
+      <p class="section-desc">经济学 × AI × 产品管理的复合能力</p>
+    </div>
+    <div class="skills-grid fade-in">
+      <div class="radar-container">
+        <div class="radar-title">能力雷达图</div>
+        <canvas id="radarChart"></canvas>
+      </div>
+      <div class="skills-categories">
+        <div class="skill-category">
+          <div class="skill-category-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            语言与工具
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">CET-6</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Excel</span>
+            <span class="skill-tag">Cursor</span>
+            <span class="skill-tag">Claude Code</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-category-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+            产品工具
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Xmind</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Excel</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-category-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            软技能
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">竞品调研</span>
+            <span class="skill-tag">需求分析</span>
+            <span class="skill-tag">Prompt工程</span>
+            <span class="skill-tag">PRD撰写</span>
+            <span class="skill-tag">数据驱动</span>
+          </div>
+        </div>
+      </div>
+    </div>    
+  </section>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalAccentBar"></div>
+    <div class="modal-hero" id="modalHero"></div>
+    <div class="modal-content" id="modalBody"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-cta">
+        <p style="font-size:18px;font-weight:600;color:var(--text-primary);margin-bottom:8px;">对我的背景感兴趣？</p>
+        <p style="font-size:14px;color:var(--text-secondary);margin-bottom:20px;">试试 AI 岗位匹配，看看我与您的职位有多契合</p>
+        <button onclick="openMatchModal()" style="padding:10px 28px;background:var(--accent-primary);color:#fff;border:none;border-radius:var(--radius-sm);font-size:14px;font-weight:600;cursor:pointer;transition:all 0.2s ease;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;margin-right:6px;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          AI 岗位匹配
+        </button>
+      </div>
+      <div class="footer-content">
+        <div>
+          <div class="footer-text">© <span id="footerYear"></span> 金履平 · 用AI赋能产品</div>
+</div>
+        <div class="footer-links">
+          <a href="#about" class="footer-link" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'});return false;">邮箱</a>
+          <a href="#about" class="footer-link" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'});return false;">电话</a>
+          <a href="金履平.pdf" class="footer-link" download="金履平-AI产品经理简历.pdf">简历PDF</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Focus management state
+    let lastFocusedElement = null;
+
+    // Mobile Menu Toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('show');
+      document.getElementById('navBackdrop').classList.toggle('show', isOpen);
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    // Close mobile menu on link click & smooth scroll
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+        navLinks.classList.remove('show');
+        document.getElementById('navBackdrop').classList.remove('show');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Close mobile menu on backdrop click
+    document.getElementById('navBackdrop').addEventListener('click', () => {
+      navLinks.classList.remove('show');
+      document.getElementById('navBackdrop').classList.remove('show');
+      document.body.style.overflow = '';
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinkItems = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 90;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinkItems.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Paste Sample JD
+    const SAMPLE_JD = `岗位:AI产品经理
+
+要求:
+- 本科及以上学历,经济学、管理学相关专业优先
+- 有AI产品或智能审批相关经验者优先
+- 熟练使用SQL进行数据分析,了解Prompt工程
+- 具备良好的需求分析和方案设计能力
+- 有CRM或企业级SaaS产品经验者加分
+- 优秀的沟通协调能力,擅长跨部门协作`;
+
+    document.getElementById('pasteBtn').addEventListener('click', () => {
+      document.getElementById('jdInput').value = SAMPLE_JD;
+    });
+
+    // ============================================
+    // AI 岗位匹配器 — 加权语义分析引擎
+    // 注：当前为客户端规则引擎，生产环境建议接入 LLM API
+    // ============================================
+
+    // 候选人能力画像（结构化知识库）
+    const CANDIDATE_PROFILE = {
+      education: {
+        level: '硕士', school: '中央民族大学', major: '中国少数民族经济',
+        keywords: ['经济', '少数民族', '经济学', '民族大学']
+      },
+      experience: {
+        years: 1,
+        domains: ['Agent编排', 'Skill设计', 'AI审批', '项目风险管控', '智能投标', 'Prompt工程'],
+        highlights: ['需求理解准确率91.6%', 'AI识别准确率92.3%', '审批提效80%', '风险汇总3小时降至1分钟', '投标节省75%']
+      },
+      skills: {
+        core: ['SQL', 'Excel', 'Cursor', 'Claude Code', 'Figma', 'Xmind'],
+        tools: ['Figma', 'Xmind', 'Cursor', 'Claude Code'],
+        soft: ['竞品调研', '需求分析', 'Prompt工程', 'PRD撰写', '数据驱动', '用户调研']
+      }
+    };
+
+    // 语义权重词典（支持同义词扩展 + 位置加权）
+    const SEMANTIC_WEIGHTS = {
+      skills: {
+        keywords: {
+          'sql': { weight: 20, aliases: ['mysql', 'postgresql', '数据库查询'] },
+          'excel': { weight: 18, aliases: ['表格', '电子表格', '数据分析'] },
+          'cursor': { weight: 15, aliases: ['ai编程', '代码编辑器', 'ide'] },
+          'claude': { weight: 15, aliases: ['claude code', 'ai助手', '大模型'] },
+          'figma': { weight: 12, aliases: ['原型', '设计', 'ui设计'] },
+          'prompt': { weight: 18, aliases: ['prompt工程', '提示词', 'few-shot'] },
+          'ai': { weight: 20, aliases: ['人工智能', '大模型', 'llm', '智能'] },
+          'agent': { weight: 18, aliases: ['智能体', 'agent编排', '多智能体'] },
+          'skill': { weight: 15, aliases: ['技能封装', 'skill设计', '能力编排'] },
+          '产品设计': { weight: 18, aliases: ['产品规划', '需求', 'prd'] },
+          '数据监控': { weight: 12, aliases: ['埋点', 'wau', '数据指标'] },
+          '审批': { weight: 14, aliases: ['审批流程', '流程设计', '工作流'] },
+          '客户管理': { weight: 12, aliases: ['crm', '客户', '客户报备'] },
+          'xmind': { weight: 8, aliases: ['思维导图', '流程图'] }
+        }
+      },
+      experience: {
+        keywords: {
+          'ai产品': { weight: 25, aliases: ['ai pm', 'ai产品经理', '人工智能产品'] },
+          '审批': { weight: 20, aliases: ['审批流程', '客户审批', '流程'] },
+          '客服': { weight: 18, aliases: ['客服平台', '工单', '用户分流', '标签'] },
+          '风险管理': { weight: 18, aliases: ['风险管控', '风险识别', '风险预警'] },
+          'agent': { weight: 18, aliases: ['智能体', 'agent编排', 'skill'] },
+          '投标': { weight: 18, aliases: ['智能投标', 'ai bidding', '招标'] },
+          '灰度': { weight: 12, aliases: ['灰度发布', 'ab测试', '实验'] },
+          '迁移': { weight: 12, aliases: ['迁移验收', '版本迁移', '灰度'] },
+          '用户调研': { weight: 10, aliases: ['调研', '访谈', '需求调研'] }
+        },
+        yearPatterns: [
+          { regex: /(\d+)\s*年/, getWeight: (y) => Math.min(80, parseInt(y) * 12) }
+        ]
+      },
+      education: {
+        keywords: {
+          '硕士': { weight: 20, aliases: ['研究生'] },
+          '本科': { weight: 10, aliases: ['学士'] },
+          '博士': { weight: 30, aliases: ['phd'] },
+          '经济': { weight: 12, aliases: ['经济学', '经济类'] },
+          '民族': { weight: 8, aliases: ['少数民族', '民族大学'] }
+        }
+      },
+      softSkills: {
+        keywords: {
+          '调研': { weight: 18, aliases: ['竞品调研', '用户调研', '市场调研'] },
+          '需求': { weight: 15, aliases: ['需求分析', '需求梳理', '需求管理'] },
+          '协作': { weight: 15, aliases: ['跨部门', '跨团队', '协调'] },
+          '数据驱动': { weight: 15, aliases: ['数据', '数据支撑', '看数据'] },
+          '方案设计': { weight: 12, aliases: ['方案', '设计', '规划'] },
+          '执行力': { weight: 12, aliases: ['落地', '推动', '跟进'] },
+          '沟通': { weight: 10, aliases: ['表达', '汇报', '演讲'] },
+          '抗压': { weight: 8, aliases: ['压力', '快节奏'] }
+        }
+      }
+    };
+
+    function matchKeyword(text, dict) {
+      let score = 0;
+      const matched = [];
+      const lower = text.toLowerCase();
+
+      for (const [key, { weight, aliases }] of Object.entries(dict)) {
+        const terms = [key, ...aliases];
+        for (const term of terms) {
+          if (lower.includes(term.toLowerCase())) {
+            // 位置加权：越靠前权重越高
+            const pos = lower.indexOf(term.toLowerCase());
+            const posBonus = Math.max(0.9, 1 - pos / lower.length * 0.3);
+            score += weight * posBonus;
+            matched.push(key);
+            break;
+          }
+        }
+      }
+      return { score: Math.min(100, score), matched };
+    }
+
+    // Match Algorithm
+    function analyzeJD(jdText) {
+      const text = jdText.toLowerCase();
+
+      // 1. 技能维度 — 基础能力打底 50 分，关键词匹配最高补 50 分
+      const skillResult = matchKeyword(text, SEMANTIC_WEIGHTS.skills.keywords);
+      const skillScore = Math.min(100, 50 + skillResult.score * 0.50);
+
+      // 2. 经验维度（校招）— 三段AI产品相关实习打底 60 分，关键词最高补 40 分
+      const expResult = matchKeyword(text, SEMANTIC_WEIGHTS.experience.keywords);
+      const expScore = Math.min(100, 60 + expResult.score * 0.40);
+
+      // 3. 学历维度 — 硕士学历打底 75 分，关键词最高补 25 分
+      const eduResult = matchKeyword(text, SEMANTIC_WEIGHTS.education.keywords);
+      const eduScore = Math.min(100, 75 + eduResult.score * 0.25);
+
+      // 4. 软技能维度 — 基础素养打底 50 分，关键词最高补 50 分
+      const softResult = matchKeyword(text, SEMANTIC_WEIGHTS.softSkills.keywords);
+      const softScore = Math.min(100, 50 + softResult.score * 0.50);
+
+      // 生成亮点
+      const highlights = [];
+      if (skillResult.matched.length > 0) {
+        highlights.push({ icon: '✓', text: `技能匹配：具备 ${skillResult.matched.slice(0, 4).join('、')} 等核心能力` });
+      }
+      if (expScore >= 65) {
+        highlights.push({ icon: '✓', text: `经验契合：拥有滴滴、金山办公、联想AI产品经历，覆盖${CANDIDATE_PROFILE.experience.domains.slice(0, 3).join('、')}等领域` });
+      }
+      if (eduScore >= 80) {
+        highlights.push({ icon: '✓', text: `学历达标：${CANDIDATE_PROFILE.education.school}${CANDIDATE_PROFILE.education.level}，${CANDIDATE_PROFILE.education.major}专业` });
+      }
+      if (softResult.matched.length >= 2) {
+        highlights.push({ icon: '✓', text: `软技能：${softResult.matched.slice(0, 3).join('、')}等能力与岗位要求高度契合` });
+      }
+      if (expResult.matched.includes('从0') || text.includes('搭建')) {
+        highlights.push({ icon: '★', text: '独特优势：具备多个从0到1数据平台建设经验' });
+      }
+
+      // 综合评分
+      const totalScore = Math.round(
+        skillScore * 0.35 + expScore * 0.30 + eduScore * 0.15 + softScore * 0.20
+      );
+
+      // 智能总结
+      let summary = '';
+      if (totalScore >= 90) {
+        summary = `候选人整体素质与该岗位高度匹配。在滴滴、金山办公、联想积累了AI产品实践经验，具备Agent编排、Prompt工程和数据分析能力，技能矩阵与JD要求高度契合。软技能方面展现出良好的需求分析与竞品调研能力，是该岗位的优质人选。建议优先安排面试。`;
+      } else if (totalScore >= 80) {
+        const gap = skillResult.matched.length < 3 ? `在${skillResult.matched.length ? '部分' : '核心'}技能上可进一步强化` : '';
+        summary = `候选人与岗位基本匹配。在AI产品和数据分析方面具备相应能力，经验积累与岗位要求大体吻合。${gap}建议结合候选人在滴滴、金山办公、联想的实践经验，综合评估其成长潜力。`;
+      } else if (totalScore >= 70) {
+        summary = `该岗位与候选人当前方向存在一定差异。建议关注JD中未覆盖的候选人优势（如AI审批经验、Prompt工程能力），判断是否有跨界匹配的可能性。`;
+      } else {
+        summary = `该岗位与候选人方向差异较大，匹配度偏低。建议从技能互补或经验迁移角度重新评估，或关注候选人其他方向的适配性。`;
+      }
+
+      return {
+        totalScore,
+        dimensions: {
+          education: Math.round(eduScore),
+          experience: Math.round(expScore),
+          skills: Math.round(skillScore),
+          soft: Math.round(softScore)
+        },
+        highlights,
+        summary
+      };
+    }
+
+    // Match Button Click
+    const matchBtn = document.getElementById('matchBtn');
+    const matchResults = document.getElementById('matchResults');
+
+    matchBtn.addEventListener('click', () => {
+      const jdText = document.getElementById('jdInput').value.trim();
+
+      if (!jdText) {
+        document.getElementById('jdInput').focus();
+        return;
+      }
+
+      // Show loading state
+      matchBtn.classList.add('loading');
+      matchBtn.disabled = true;
+      matchResults.classList.remove('show');
+      document.getElementById('jdWrap').classList.add('scanning');
+
+      // Simulate analysis delay
+      setTimeout(() => {
+        const result = analyzeJD(jdText);
+
+        // Animate total score (count up)
+        const totalScoreEl = document.getElementById('totalScore');
+        const scoreClass = result.totalScore < 70 ? ' low' : result.totalScore < 80 ? ' deep' : result.totalScore < 90 ? ' medium' : '';
+        let current = 0;
+        const step = result.totalScore / 40;
+        const scoreTimer = setInterval(() => {
+          current += step;
+          if (current >= result.totalScore) {
+            current = result.totalScore;
+            clearInterval(scoreTimer);
+          }
+          totalScoreEl.textContent = Math.round(current);
+        }, 25);
+        totalScoreEl.className = 'score-value' + scoreClass;
+
+        // Animate score bar with glow
+        setTimeout(() => {
+          const bar = document.getElementById('scoreBarFill');
+          bar.style.width = result.totalScore + '%';
+          bar.style.boxShadow = '0 0 12px rgba(99,102,241,0.5)';
+        }, 100);
+
+        // Update dimension scores with animation
+        animateScore('eduScore', result.dimensions.education);
+        animateScore('expScore', result.dimensions.experience);
+        animateScore('skillScore', result.dimensions.skills);
+        animateScore('softScore', result.dimensions.soft);
+
+        // Update highlights
+        const highlightsEl = document.getElementById('highlights');
+        highlightsEl.innerHTML = result.highlights.map(h => `
+          <div class="highlight-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>${h.text}</span>
+          </div>
+        `).join('');
+
+        // Update summary
+        document.getElementById('summary').textContent = result.summary;
+
+        // Show results
+        matchResults.classList.add('show');
+
+        // Reset button
+        matchBtn.classList.remove('loading');
+        matchBtn.disabled = false;
+        document.getElementById('jdWrap').classList.remove('scanning');
+
+        // Scroll to results
+        matchResults.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 1500);
+    });
+
+    function animateScore(elementId, target) {
+      const el = document.getElementById(elementId);
+      let current = 0;
+      const increment = target / 30;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          current = target;
+          clearInterval(timer);
+        }
+        el.textContent = Math.round(current);
+      }, 30);
+    }
+
+    // Experience Card Toggle
+    function toggleExperience(header) {
+      const card = header.closest('.experience-card');
+      const isExpanded = card.dataset.expanded === 'true';
+
+      // Close all cards
+      document.querySelectorAll('.experience-card').forEach(c => {
+        c.dataset.expanded = 'false';
+        c.classList.remove('expanded');
+      });
+
+      // Open clicked card if it was closed
+      if (!isExpanded) {
+        card.dataset.expanded = 'true';
+        card.classList.add('expanded');
+      }
+    }
+
+    // Canvas Radar Chart — 轻量零依赖
+    const RADAR_DATA = { labels: ['学历', '经验', '技能', '软技能', '成长性'], values: [80, 72, 78, 85, 92] };
+
+    function drawRadar(canvas) {
+      if (!canvas) return;
+      const dpr = window.devicePixelRatio || 2;
+      const rect = canvas.getBoundingClientRect();
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr);
+
+      const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+      const W = rect.width, H = rect.height;
+      const pad = 55, cx = W / 2, cy = H / 2 + 5, R = Math.min(W, H) / 2 - pad;
+      const n = RADAR_DATA.labels.length, maxVal = 100, rings = 5;
+
+      // 计算顶点坐标
+      const angle = (i) => -Math.PI / 2 + (2 * Math.PI / n) * i;
+      const pt = (i, r) => [cx + r * Math.cos(angle(i)), cy + r * Math.sin(angle(i))];
+
+      // 背景网格
+      for (let r = 1; r <= rings; r++) {
+        const rad = R * r / rings;
+        ctx.beginPath();
+        for (let i = 0; i <= n; i++) { const p = pt(i % n, rad); i === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); }
+        ctx.closePath();
+        ctx.fillStyle = r % 2 === 0 ? 'transparent' : (isDark ? 'rgba(48,54,61,0.25)' : 'rgba(228,231,235,0.25)');
+        ctx.fill();
+        ctx.strokeStyle = isDark ? '#30363D' : '#E4E7EB';
+        ctx.lineWidth = 1;
+        ctx.setLineDash(r === rings ? [] : [4, 4]);
+        ctx.stroke();
+      }
+      ctx.setLineDash([]);
+
+      // 轴线 + 标签
+      for (let i = 0; i < n; i++) {
+        const p = pt(i, R);
+        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p[0], p[1]);
+        ctx.strokeStyle = isDark ? '#30363D' : '#E4E7EB'; ctx.lineWidth = 1; ctx.stroke();
+        const lp = pt(i, R + 20);
+        ctx.fillStyle = isDark ? '#8B949E' : '#5E6C84';
+        ctx.font = '500 13px "Noto Sans SC", sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText(RADAR_DATA.labels[i], lp[0], lp[1]);
+      }
+
+      // 数据区域
+      const dataPts = RADAR_DATA.values.map((v, i) => pt(i, R * v / maxVal));
+      // 光晕
+      ctx.beginPath();
+      dataPts.forEach((p, i) => i === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]));
+      ctx.closePath();
+      const glow = ctx.createRadialGradient(cx, cy, 0, cx, cy, R);
+      glow.addColorStop(0, 'rgba(76,124,240,0.32)'); glow.addColorStop(0.6, 'rgba(76,124,240,0.12)'); glow.addColorStop(1, 'rgba(76,124,240,0.02)');
+      ctx.fillStyle = glow; ctx.fill();
+      // 描边光晕
+      ctx.shadowColor = 'rgba(76,124,240,0.5)'; ctx.shadowBlur = 8; ctx.shadowOffsetY = 2;
+      ctx.strokeStyle = '#4C7CF0'; ctx.lineWidth = 2.5; ctx.lineJoin = 'round'; ctx.stroke();
+      ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+      // 数据点
+      dataPts.forEach(p => {
+        ctx.beginPath(); ctx.arc(p[0], p[1], 5, 0, Math.PI * 2);
+        ctx.fillStyle = '#4C7CF0'; ctx.fill();
+        ctx.strokeStyle = isDark ? '#161B22' : '#FFFFFF'; ctx.lineWidth = 2.5; ctx.stroke();
+      });
+    }
+
+    function initRadarChart() { drawRadar(document.getElementById('radarChart')); }
+
+    // Intersection Observer for fade-in animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+      observer.observe(el);
+    });
+
+    // Section scroll fade effect (exit + enter)
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const el = entry.target;
+        el.classList.remove('section--exiting', 'section--entering');
+        if (!entry.isIntersecting) {
+          if (entry.boundingClientRect.top < 0) {
+            el.classList.add('section--exiting');
+          } else {
+            el.classList.add('section--entering');
+          }
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.section').forEach(section => {
+      sectionObserver.observe(section);
+    });
+
+    // Initialize radar chart when visible
+    const radarObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          initRadarChart();
+          radarObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    radarObserver.observe(document.getElementById('radarChart'));
+
+    // Handle resize
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(initRadarChart, 250);
+    });
+
+    // ============================================
+    // Theme Toggle (Dark default / Light mode)
+    // ============================================
+    function isDarkMode() {
+      return document.documentElement.getAttribute('data-theme') !== 'light';
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const newTheme = isDarkMode() ? 'light' : 'dark';
+      if (newTheme === 'light') {
+        html.setAttribute('data-theme', 'light');
+      } else {
+        html.removeAttribute('data-theme');
+      }
+      localStorage.setItem('theme', newTheme);
+      initRadarChart();
+    }
+
+    // Load saved theme
+    function loadTheme() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    }
+
+    loadTheme();
+
+    // ============================================
+    // Hero Particle / Neural Network Canvas
+    // ============================================
+    (function initHeroCanvas() {
+      const canvas = document.getElementById('heroCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      let animId;
+      const COUNT = 60;
+      const MAX_DIST = 150;
+
+      function resize() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        const dpr = window.devicePixelRatio || 1;
+        canvas.width = rect.width * dpr;
+        canvas.height = rect.height * dpr;
+        canvas.style.width = rect.width + 'px';
+        canvas.style.height = rect.height + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function createParticles() {
+        const w = canvas.width / (window.devicePixelRatio || 1);
+        const h = canvas.height / (window.devicePixelRatio || 1);
+        particles = [];
+        for (let i = 0; i < COUNT; i++) {
+          particles.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            vx: (Math.random() - 0.5) * 0.4,
+            vy: (Math.random() - 0.5) * 0.4,
+            r: Math.random() * 2 + 1,
+          });
+        }
+      }
+
+      function draw() {
+        const w = canvas.width / (window.devicePixelRatio || 1);
+        const h = canvas.height / (window.devicePixelRatio || 1);
+        ctx.clearRect(0, 0, w, h);
+        const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+        const nodeColor = isDark ? 'rgba(99,102,241,0.6)' : 'rgba(99,102,241,0.35)';
+        const lineColor = isDark ? 'rgba(99,102,241,' : 'rgba(99,102,241,';
+
+        // Draw connections
+        for (let i = 0; i < particles.length; i++) {
+          for (let j = i + 1; j < particles.length; j++) {
+            const dx = particles[i].x - particles[j].x;
+            const dy = particles[i].y - particles[j].y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < MAX_DIST) {
+              const alpha = (1 - dist / MAX_DIST) * (isDark ? 0.25 : 0.15);
+              ctx.beginPath();
+              ctx.moveTo(particles[i].x, particles[i].y);
+              ctx.lineTo(particles[j].x, particles[j].y);
+              ctx.strokeStyle = lineColor + alpha + ')';
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Draw nodes
+        for (const p of particles) {
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = nodeColor;
+          ctx.fill();
+
+          // Move
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          if (p.y < 0 || p.y > h) p.vy *= -1;
+        }
+
+        animId = requestAnimationFrame(draw);
+      }
+
+      resize();
+      createParticles();
+      draw();
+      window.addEventListener('resize', () => { resize(); createParticles(); });
+    })();
+
+    // Dynamic footer year
+    document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+    // ============================================
+    // Keyboard Shortcuts
+    // ============================================
+    function toggleShortcutsPanel() {
+      const panel = document.getElementById('shortcutsPanel');
+      const overlay = document.getElementById('shortcutsOverlay');
+      const isShowing = panel.classList.contains('show');
+      panel.classList.toggle('show');
+      overlay.classList.toggle('show');
+      if (!isShowing) {
+        lastFocusedElement = document.activeElement;
+        panel.querySelector('.shortcuts-close').focus();
+      } else {
+        if (lastFocusedElement) { lastFocusedElement.focus(); lastFocusedElement = null; }
+      }
+    }
+
+    // Export Resume JSON
+    function exportResumeJSON() {
+      const resumeData = {
+        "个人信息": {
+          "姓名": "金履平",
+          "年龄": 24,
+          "邮箱": "jlp9442@163.com",
+          "电话": "18212589442"
+        },
+        "教育背景": [
+          {
+            "学校": "中央民族大学",
+            "学位": "硕士",
+            "专业": "中国少数民族经济",
+            "时间": "2024.9-2027.6",
+            "亮点": ["GPA 4.20/5.0", "专业排名2/26", "学业二等奖学金2次"]
+          },
+          {
+            "学校": "大连民族大学",
+            "学位": "学士",
+            "专业": "经济学",
+            "时间": "2020.9-2024.6",
+            "亮点": ["GPA 3.90/5.0", "专业排名5/144", "综合二等奖学金3次", "大连市优秀毕业生"]
+          }
+        ],
+        "实习经历": [
+          {
+            "公司": "滴滴出行",
+            "职位": "AI产品经理",
+            "部门": "平台产品部",
+            "时间": "2026.7-至今",
+            "项目": [
+              {
+                "名称": "流量标签与客服需求评审",
+                "成果": ["独立负责15个标签需求", "Skill评审准确率约91%"]
+              },
+              {
+                "名称": "标签需求Agent",
+                "成果": ["需求理解准确率约91.6%", "可复用标签召回率约90%", "复用判断与人工一致率约88%"]
+              }
+            ]
+          },
+          {
+            "公司": "北京金山办公软件股份有限公司",
+            "职位": "AI产品经理",
+            "部门": "数字化产品部",
+            "时间": "2026.4-2026.6",
+            "项目": [
+              {
+                "名称": "AI+客户审批",
+                "成果": ["整组识别准确率92.3%", "人工审批效率提升约80%"]
+              },
+              {
+                "名称": "AI+项目风险管控",
+                "成果": ["周度风险汇总耗时由3小时降至1分钟", "一期支持20余名管理层"]
+              }
+            ]
+          },
+          {
+            "公司": "联想（北京）有限公司",
+            "职位": "解决方案产品经理",
+            "部门": "Digital Transformation",
+            "时间": "2025.8-2025.12",
+            "项目": [
+              {
+                "名称": "智能投标 (AI Bidding)",
+                "成果": ["调研10款行业产品并完成10组测试", "相较原流程节省约75%处理时间"]
+              }
+            ]
+          }
+        ],
+        "荣誉技能": {
+          "奖学金": ["中央民族大学学业二等奖学金2次", "大连民族大学综合二等奖学金3次"],
+          "荣誉称号": ["大连市优秀毕业生", "大连民族大学优秀三好学生称号3次"],
+          "学科竞赛": ["挑战杯首都大学生课外学术科技作品竞赛主赛道二等奖", "中国国际大学生创新大赛北京赛区三等奖"],
+          "技能": ["CET-6", "Excel", "SQL", "Figma", "Xmind", "Cursor", "Claude Code"]
+        },
+        "项目经历": [
+          {
+            "项目名": "面面——AI面试训练伴侣",
+            "时间": "2026.7-至今",
+            "描述": "构建材料准备、模拟面试、复盘诊断、专项重练的完整训练链路",
+            "技术栈": ["AI Workflow", "Evidence-driven证据链", "评测体系", "Web端"],
+            "亮点": ["基于简历、JD、项目材料与历史训练构建用户上下文", "设计经历理解到能力记忆的AI Workflow", "建立事实一致性、岗位相关性、追问深度、反馈有效性等指标", "完成Web端部署"]
+          },
+          {
+            "项目名": "Smart Archivist",
+            "角色": "独立设计与开发",
+            "时间": "2026.05",
+            "描述": "AI驱动的多模态文档自动整理管线，支持图片/PDF/Word/文本等多种输入格式",
+            "技术栈": ["Claude Code", "多模态OCR", "CSS设计系统", "规则引擎", "HTML/DOCX"],
+            "亮点": ["单篇整理30分钟→3分钟提效10倍", "输出格式一致性99%", "迭代v1.0→v1.4五个版本", "设计令牌体系HTML/DOCX双端一致"]
+          },
+          {
+            "项目名": "AI Resume Site",
+            "角色": "独立设计与开发",
+            "时间": "2026.05",
+            "描述": "AI驱动的个人简历网页，集成岗位智能匹配引擎与完整设计系统",
+            "技术栈": ["HTML/CSS/JS", "语义分析引擎", "Design Token", "Canvas", "Claude Code"],
+            "亮点": ["四维加权匹配引擎覆盖30+技能同义词", "浅色/深色双主题三端适配", "Lighthouse性能评分95+", "单文件零框架依赖<50KB"]
+          },
+          {
+            "项目名": "B2B AI Validation",
+            "角色": "独立设计与开发",
+            "时间": "2026.06",
+            "描述": "B端AI功能PRD上线前验证Skill，将PRD转化为测评集、Bad Case回归、灰度门槛",
+            "技术栈": ["Claude Code", "Python", "Prompt工程", "CSV/Excel", "测评体系"],
+            "亮点": ["7种AI功能类型×15步验证流程", "PRD证据链+置信度分级+待确认标注", "6层测评集分层含脏数据规则", "Python批量验证+CSV指标自动计算"]
+          }
+        ]
+      };
+
+      const blob = new Blob([JSON.stringify(resumeData, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'resume-jin_lvping.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      // Show brief notification
+      const btn = document.getElementById('exportBtn');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> 已导出';
+      btn.style.background = '#36B37E';
+      setTimeout(() => {
+        btn.innerHTML = originalText;
+        btn.style.background = '';
+      }, 2000);
+    }
+
+    // Modal Data
+    const MODAL_DATA = {
+      exp1: {
+        type: 'exp',
+        title: '流量标签、Skill设计与Agent搭建',
+        company: '滴滴出行',
+        department: '平台产品部',
+        time: '2026.07 - 至今',
+        logo: { text: '滴滴', class: 'logo-didi' },
+        responsibilities: [
+          '通过标签识别不同类型的用户与工单，驱动系统自动分流或辅助客服判断；独立负责网约车、两轮车等全业务线的15个标签需求，梳理标签口径、判断规则及数据来源，推动接入人工客服工作台、工单流转和用户分流等链路',
+          '面对客服业务提需内容质量不一的问题，设计客服业务需求评审Skill，按交付形态、业务影响划分需求类型，设计轻量、标准、增强三档评审机制，支持智能评审、辅助撰写及修改',
+          '将需求澄清、标签查重及复用判断流程产品化，设计1个主Agent与6个Skill，实现“需求理解与评审→标签检索→复用判断→灰度验证→新增提需”决策链路',
+          '基于60个历史需求构建评测集，对需求理解、标签召回和复用判断进行量化验证'
+        ],
+        achievements: [
+          '客服业务需求评审Skill一期准确率约91%',
+          '需求理解准确率约91.6%，可复用标签召回率约90%',
+          '复用判断与人工一致率约88%'
+        ]
+      },
+      exp2: {
+        type: 'exp',
+        title: 'AI+客户审批 & AI+项目风险管控',
+        company: '北京金山办公软件股份有限公司',
+        department: '数字化产品部',
+        time: '2026.04 - 2026.06',
+        logo: { text: 'WPS', class: 'logo-kingsoft' },
+        responsibilities: [
+          '针对CRM客户报备的超范围报备、重复报备、客户名称错误、客户类型误填等异常场景，拆解审批规则，设计人工复核与兜底机制，形成“触发验证→AI识别→结果写入→流程流转”链路',
+          '对比评估多款大模型，通过Prompt优化、Few-shot补充及Bad Case归因持续迭代，并建立上线反馈闭环',
+          '梳理项目风险查看与处置需求，划分4类核心风险场景、5类业务对象、20+关键字段，完成信息架构、权限边界及风险推送流程设计',
+          '参与设计AI风险总结规则与Prompt，搭建“AI总结→风险概览→项目明细”三级看板'
+        ],
+        achievements: [
+          'AI+客户审批一期整组识别准确率92.3%，人工审批效率提升约80%',
+          'AI+项目风险管控一期支持20余名管理层快速识别高风险项目',
+          '周度风险汇总耗时由3小时降至1分钟，耗时降低约99.4%'
+        ]
+      },
+      exp3: {
+        type: 'exp',
+        title: '智能投标 AI Bidding',
+        company: '联想（北京）有限公司',
+        department: 'Digital Transformation',
+        time: '2025.08 - 2025.12',
+        logo: { text: 'Lenovo', class: 'logo-lenovo' },
+        responsibilities: [
+          '围绕智能投标的“投标文件生成”场景，深度调研10款行业产品，从用户流程、功能模块、后台配置与AI模型等维度进行拆解',
+          '使用3份真实招标文件完成10组测试，输出竞品分析与场景对标结论，助推形成完整的核心能力矩阵',
+          '聚焦“业绩案例匹配”功能，拆解销售查询、案例复用、法务合规审核等业务链路',
+          '设计“销售智能体查询+法务智能体调取”方案，明确字段规则、角色权限、异常提示与查询路径'
+        ],
+        achievements: [
+          '完成10款行业产品深度调研与10组真实测试',
+          '推动形成智能投标核心能力矩阵',
+          '业绩案例匹配方案相较原流程节省约75%处理时间'
+        ]
+      },
+      proj1: {
+        type: 'proj',
+        title: 'Smart Archivist',
+        subtitle: 'AI文档智能整理工具',
+        gradient: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>',
+        description: '独立设计并落地了一套AI驱动的多模态文档自动整理管线，支持图片/PDF/Word/文本等多种输入格式，自动完成"提取→清洗→分类→打标签→结构化排版→归档"全流程，单篇整理时间从约30分钟压缩至3分钟以内。',
+        tech: ['Claude Code', '多模态OCR', 'CSS设计系统', '规则引擎', 'HTML/DOCX'],
+        highlights: [
+          '单篇整理时间：30分钟→3分钟，提效10倍',
+          '输出格式一致性99%（设计系统+14项检查清单双重保障）',
+          '迭代5个版本（v1.0→v1.4），从"能跑"到"好看好用"',
+          '从零定义完整设计令牌体系，HTML/DOCX双端输出风格一致'
+        ]
+      },
+      proj2: {
+        type: 'proj',
+        title: 'AI Resume Site',
+        subtitle: 'AI驱动的个人品牌网站',
+        gradient: 'linear-gradient(135deg, #0EA5E9 0%, #6366F1 100%)',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>',
+        description: '独立设计并开发了一款AI驱动的个人简历网页，集成岗位智能匹配引擎、多端适配设计系统与交互体验优化，探索AI在个人品牌展示与求职匹配场景中的产品化落地。',
+        tech: ['HTML/CSS/JS', '语义分析引擎', 'Design Token', 'Canvas', 'Claude Code'],
+        highlights: [
+          '匹配引擎覆盖30+技能同义词，四维评分粒度到0-100分',
+          '设计系统覆盖浅色/深色双主题，适配手机/平板/桌面三端',
+          '页面Lighthouse性能评分95+，SEO标签完整',
+          '全站单文件实现，零框架依赖，加载体积<50KB'
+        ]
+      },
+      proj3: {
+        type: 'proj',
+        title: 'B2B AI Validation',
+        subtitle: 'B端AI功能上线前验证体系',
+        gradient: 'linear-gradient(135deg, #10B981 0%, #059669 100%)',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>',
+        description: '独立设计了一套面向中文B端AI产品的PRD上线前验证Skill，将AI客户审批、AI项目风险管理、智能问答等PRD转化为PRD证据链解析、AI功能边界拆解、仿真数据规则、AI测评集、Bad Case回归表、验证指标看板、灰度上线门槛和验证报告。内置15步验证流程、7种AI功能类型矩阵，配套Python辅助脚本。',
+        tech: ['Claude Code', 'Python', 'Prompt工程', 'CSV/Excel', '测评体系'],
+        highlights: [
+          '定义7种AI功能类型×15步标准化验证流程，覆盖审批预审/风险识别/文档解析/内容生成/问答/分类/推荐',
+          '四维质量控制：PRD证据链溯源+置信度分级+模型推断强制标注"待业务确认"+正式Golden Set仅来自PRD明确规则',
+          '6层测评集分层（Smoke/Golden/Boundary/BadCase/Stability/Security），内置脏数据规则（简称/曾用名/格式变异）',
+          '支持Python脚本批量验证+CSV指标自动计算，兼容中文参数别名，编码命名双轨制防乱码'
+        ]
+      },
+      proj4: {
+        type: 'proj',
+        title: '面面——AI面试训练伴侣',
+        subtitle: '持续理解、陪伴训练、促进能力成长',
+        gradient: 'linear-gradient(135deg, #7C3AED 0%, #EC4899 100%)',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path><path d="M8 9h8M8 13h5"></path></svg>',
+        description: '针对现有面试工具题目泛化、反馈一次性、训练难沉淀的问题，构建“材料准备、模拟面试、复盘诊断、专项重练”的完整链路，为求职者打造持续理解、陪伴训练、能力成长的AI面试产品。',
+        tech: ['AI Workflow', 'Evidence-driven证据链', 'Prompt', '评测体系', 'Web端'],
+        highlights: [
+          '基于简历、JD、项目材料、历史训练构建用户上下文',
+          '设计“经历理解→岗位匹配→问题生成→动态追问→回答诊断→能力记忆”的AI Workflow',
+          '用Evidence-driven证据链约束生成内容，降低编造风险',
+          '建立事实一致性、岗位相关性、追问深度、反馈有效性等评测指标，并完成Web端部署'
+        ]
+      }
+    };
+
+    // Match Modal
+    function openMatchModal() {
+      lastFocusedElement = document.activeElement;
+      document.getElementById('matchOverlay').classList.add('show');
+      document.getElementById('matchModal').classList.add('show');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('jdInput').focus();
+      document.addEventListener('keydown', trapMatchFocus);
+    }
+
+    function closeMatchModal() {
+      document.getElementById('matchOverlay').classList.remove('show');
+      document.getElementById('matchModal').classList.remove('show');
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', trapMatchFocus);
+      if (lastFocusedElement) { lastFocusedElement.focus(); lastFocusedElement = null; }
+    }
+
+    function trapMatchFocus(e) {
+      const modal = document.getElementById('matchModal');
+      if (!modal.classList.contains('show')) return;
+      const focusable = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      if (focusable.length === 0) return;
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (e.key === 'Tab') {
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    }
+
+    // Modal with focus trap
+    // Focus trap for experience modal (lastFocusedElement declared at top of script)
+    function trapFocus(e) {
+      const modal = document.getElementById('modal');
+      if (!modal.classList.contains('show')) return;
+      const focusable = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      if (focusable.length === 0) return;
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (e.key === 'Tab') {
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    }
+
+    // Open Modal
+    function openModal(id) {
+      const data = MODAL_DATA[id];
+      if (!data) return;
+      lastFocusedElement = document.activeElement;
+
+      const isExp = data.type === 'exp';
+      const accentCls = isExp ? 'exp' : 'proj';
+
+      // Accent bar
+      document.getElementById('modalAccentBar').innerHTML =
+        `<div class="modal-accent-bar modal-accent-bar--${accentCls}"></div>`;
+
+      // Hero header — one row: [icon] [title + meta badges] [close]
+      let iconHTML = '';
+      if (isExp) {
+        iconHTML = `<div class="modal-hero-icon ${data.logo.class}">${data.logo.text}</div>`;
+      } else {
+        iconHTML = `<div class="modal-hero-icon modal-hero-icon--proj" style="background:${data.gradient}">${data.icon}</div>`;
+      }
+
+      let metaHTML = '';
+      if (isExp) {
+        metaHTML = `<span class="modal-hero-badge modal-hero-badge--exp">${data.company}</span>` +
+          `<span class="modal-hero-badge modal-hero-badge--exp">${data.department}</span>` +
+          `<span class="modal-hero-badge modal-hero-badge--time">${data.time}</span>`;
+      } else {
+        metaHTML = `<span class="modal-hero-badge modal-hero-badge--proj">${data.subtitle}</span>`;
+      }
+
+      document.getElementById('modalHero').innerHTML =
+        iconHTML +
+        `<div class="modal-hero-info">` +
+          `<div class="modal-hero-title">${data.title}</div>` +
+          `<div class="modal-hero-meta">${metaHTML}</div>` +
+        `</div>` +
+        `<button class="modal-close" onclick="closeModal()" aria-label="关闭详情">` +
+          `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">` +
+            `<line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>` +
+          `</svg>` +
+        `</button>`;
+
+      // Body content
+      let bodyHTML = '';
+
+      if (isExp) {
+        // Responsibilities
+        bodyHTML += '<div class="modal-block">';
+        bodyHTML += '<div class="modal-block-header">' +
+          `<div class="modal-block-icon modal-block-icon--exp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg></div>` +
+          '<div class="modal-block-title">核心职责</div></div>';
+        bodyHTML += '<ul class="modal-num-list">';
+        data.responsibilities.forEach((item, i) => {
+          bodyHTML += `<li><span class="num num--exp">${String(i + 1).padStart(2, '0')}</span><span>${item}</span></li>`;
+        });
+        bodyHTML += '</ul></div>';
+
+        // Achievements as metric cards
+        bodyHTML += '<div class="modal-block">';
+        bodyHTML += '<div class="modal-block-header">' +
+          `<div class="modal-block-icon modal-block-icon--exp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></div>` +
+          '<div class="modal-block-title">核心成果</div></div>';
+        bodyHTML += '<div class="modal-metrics">';
+        data.achievements.forEach(item => {
+          bodyHTML += `<div class="modal-metric"><div class="modal-metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></div><div class="modal-metric-text">${item}</div></div>`;
+        });
+        bodyHTML += '</div></div>';
+
+      } else {
+        // Description
+        bodyHTML += `<div class="modal-block"><div class="modal-quote">${data.description}</div></div>`;
+
+        // Tech stack as pills
+        bodyHTML += '<div class="modal-block">';
+        bodyHTML += '<div class="modal-block-header">' +
+          `<div class="modal-block-icon modal-block-icon--proj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></div>` +
+          '<div class="modal-block-title">技术栈</div></div>';
+        bodyHTML += '<div class="modal-pills">';
+        data.tech.forEach(item => {
+          bodyHTML += `<span class="modal-pill">${item}</span>`;
+        });
+        bodyHTML += '</div></div>';
+
+        // Highlights as mini timeline
+        bodyHTML += '<div class="modal-block">';
+        bodyHTML += '<div class="modal-block-header">' +
+          `<div class="modal-block-icon modal-block-icon--proj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>` +
+          '<div class="modal-block-title">项目亮点</div></div>';
+        bodyHTML += '<ul class="modal-timeline-mini">';
+        data.highlights.forEach(item => {
+          bodyHTML += `<li>${item}</li>`;
+        });
+        bodyHTML += '</ul></div>';
+      }
+
+      document.getElementById('modalBody').innerHTML = bodyHTML;
+      document.getElementById('modalOverlay').classList.add('show');
+      document.getElementById('modal').classList.add('show');
+      document.body.style.overflow = 'hidden';
+      document.addEventListener('keydown', trapFocus);
+      const closeBtn = document.querySelector('#modal .modal-close');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    // Close Modal
+    function closeModal() {
+      document.getElementById('modalOverlay').classList.remove('show');
+      document.getElementById('modal').classList.remove('show');
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', trapFocus);
+      if (lastFocusedElement) { lastFocusedElement.focus(); lastFocusedElement = null; }
+    }
+
+    // Keyboard event listener
+    document.addEventListener('keydown', (e) => {
+      // Don't trigger shortcuts when typing in input/textarea
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') {
+        return;
+      }
+
+      switch(e.key) {
+        case '?':
+          e.preventDefault();
+          toggleShortcutsPanel();
+          break;
+        case 'd':
+        case 'D':
+          e.preventDefault();
+          toggleTheme();
+          break;
+        case 'e':
+        case 'E':
+          e.preventDefault();
+          exportResumeJSON();
+          break;
+        case '1':
+          document.getElementById('hero').scrollIntoView({ behavior: 'smooth' });
+          break;
+        case '2':
+          document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+          break;
+        case '3':
+          document.getElementById('education').scrollIntoView({ behavior: 'smooth' });
+          break;
+        case '4':
+          document.getElementById('experience').scrollIntoView({ behavior: 'smooth' });
+          break;
+        case '5':
+          document.getElementById('projects').scrollIntoView({ behavior: 'smooth' });
+          break;
+        case '6':
+          document.getElementById('skills').scrollIntoView({ behavior: 'smooth' });
+          break;
+        case 'm':
+        case 'M':
+          e.preventDefault();
+          openMatchModal();
+          break;
+        case 'Escape':
+          const shortcutsPanel = document.getElementById('shortcutsPanel');
+          const modal = document.getElementById('modal');
+          const matchModal = document.getElementById('matchModal');
+          if (matchModal && matchModal.classList.contains('show')) {
+            closeMatchModal();
+          } else if (modal.classList.contains('show')) {
+            closeModal();
+          } else if (shortcutsPanel.classList.contains('show')) {
+            toggleShortcutsPanel();
+          }
+          break;
+      }
+    });
+  </script>
+</body>
+</html>
